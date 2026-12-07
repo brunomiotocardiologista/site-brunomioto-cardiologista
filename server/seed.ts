@@ -1224,7 +1224,7 @@ Na **doença arterial coronária crônica**, também chamada de síndrome corona
 Antes de falar de procedimento, vale dizer o que não muda. Todo paciente com doença coronária faz o chamado **tratamento clínico otimizado**:
 
 1. Remédio para baixar o colesterol, em geral uma estatina, com meta de **LDL**, o colesterol ruim, mais baixa que a da população geral. Os números estão no artigo sobre [colesterol alto](/blog/colesterol-alto-entenda-os-numeros-e-as-metas-que-realmente-importam).
-2. Antiagregante, como a aspirina, para diminuir a chance de formar coágulo.
+2. Antiagregante, como a [aspirina](/blog/aspirina-todo-dia-quem-deve-tomar), para diminuir a chance de formar coágulo.
 3. Controle da pressão, da glicemia e do peso, e parar de fumar.
 4. Remédio para angina, quando há sintoma.
 
@@ -1572,6 +1572,103 @@ Publicado em 15/11/2026 · Revisado em 15/11/2026
 Este artigo é informativo e não substitui a consulta médica.
 
 **Fontes:** Lincoff AM et al., Semaglutide and cardiovascular outcomes in obesity without diabetes, N Engl J Med 2023 (doi:10.1056/NEJMoa2307563). Deanfield J et al., Semaglutide and cardiovascular outcomes by baseline and changes in adiposity measurements: a prespecified analysis of the SELECT trial, Lancet 2025 (doi:10.1016/S0140-6736(25)01375-3). McGuire DK et al., Oral semaglutide and cardiovascular outcomes in high-risk type 2 diabetes, N Engl J Med 2025 (doi:10.1056/NEJMoa2501006). Nicholls SJ et al., Cardiovascular outcomes with tirzepatide versus dulaglutide in type 2 diabetes, N Engl J Med 2025 (doi:10.1056/NEJMoa2505928). Kosiborod MN et al., Semaglutide in patients with heart failure with preserved ejection fraction and obesity, N Engl J Med 2023 (doi:10.1056/NEJMoa2306963). Packer M et al., Tirzepatide for heart failure with preserved ejection fraction and obesity, N Engl J Med 2025 (doi:10.1056/NEJMoa2410027). Wharton S et al., Oral semaglutide at a dose of 25 mg in adults with overweight or obesity, N Engl J Med 2025 (doi:10.1056/NEJMoa2500969). Vrints C et al., 2024 ESC Guidelines for the management of chronic coronary syndromes, Eur Heart J 2024 (doi:10.1093/eurheartj/ehae177). Cesar LAM et al., Diretriz de Síndrome Coronariana Crônica, Arq Bras Cardiol 2025 (doi:10.36660/abc.20250619). Simões MV et al., Diretriz Brasileira de Insuficiência Cardíaca 2026, Arq Bras Cardiol 2026 (doi:10.36660/abc.20260830). Todos os estudos citados foram financiados pelos fabricantes dos remédios.`,
+  },
+  {
+    id: 23,
+    title: "Aspirina todo dia: quem deve tomar e quem não deve",
+    slug: "aspirina-todo-dia-quem-deve-tomar",
+    excerpt: "Aspirina todo dia: quem já teve infarto, AVC ou stent deve manter, e quem nunca teve quase sempre não precisa. O que os estudos mostram e quando conversar.",
+    categoryId: 2,
+    coverImage: "/aspirina-cover.webp",
+    content: `## Devo tomar aspirina todo dia?
+
+Tomar aspirina todo dia depende de você já ter tido ou não um problema nas artérias. Quem já teve infarto, AVC (acidente vascular cerebral), stent ou ponte de safena deve manter a aspirina. Ela reduz a chance de um novo evento. Quem nunca teve, na maioria das vezes não precisa: nos estudos mais recentes, o risco de sangramento empatou com o benefício ou passou dele.
+
+Se você já toma, não pare por conta própria. A decisão de manter ou suspender é feita com o médico, olhando a sua história.
+
+## Para que serve a aspirina no coração?
+
+A aspirina, ou AAS (ácido acetilsalicílico), em dose baixa diminui a ação das plaquetas. Plaquetas são as células do sangue que formam o coágulo. O infarto acontece quando uma placa de colesterol dentro da artéria se rompe e um coágulo se forma em cima dela. Com menos coágulo, a artéria entope menos.
+
+O outro lado é que o sangue coagula menos no corpo inteiro. Por isso a aspirina aumenta o sangramento, principalmente no estômago e no intestino e, mais raramente, no cérebro. Quem deve tomar depende de qual dos dois efeitos é maior para cada pessoa.
+
+## Quem já teve infarto, AVC ou stent deve tomar?
+
+Deve. É a situação em que a aspirina mais ajuda, e os estudos são antigos e consistentes. Uma análise conjunta de 16 estudos reuniu cerca de 17 mil pessoas que já tinham doença nas artérias. Os eventos vasculares graves aconteceram em 6,7% ao ano com aspirina e em 8,2% sem ela ([Antithrombotic Trialists' Collaboration, The Lancet, 2009](https://doi.org/10.1016/S0140-6736(09)60503-1)). Eventos vasculares graves são infarto, AVC e morte por causa cardiovascular.
+
+A [diretriz europeia de síndromes coronarianas crônicas de 2024](https://doi.org/10.1093/eurheartj/ehae177), da Sociedade Europeia de Cardiologia, recomenda aspirina em dose baixa por toda a vida nesses casos. Para quem já teve infarto ou colocou stent, a mesma diretriz coloca o clopidogrel como alternativa segura e eficaz à aspirina. A [Diretriz Brasileira de Síndrome Coronariana Crônica de 2025](https://doi.org/10.36660/abc.20250619), da Sociedade Brasileira de Cardiologia, também considera o clopidogrel uma alternativa, com efeito pelo menos parecido com o da aspirina.
+
+Essa troca vale para o tratamento de longo prazo. Logo depois do infarto ou do stent, os dois remédios costumam ser usados juntos, por um prazo que o seu cardiologista define. Depois da cirurgia de ponte de safena, as duas diretrizes mantêm a aspirina por tempo indefinido. A escolha entre aspirina e clopidogrel é do seu médico.
+
+O lugar da aspirina no tratamento da doença coronária está no artigo sobre [stent ou tratamento clínico na doença coronária crônica](/blog/stent-ou-tratamento-clinico-doenca-coronaria-cronica).
+
+## E quem nunca teve problema no coração?
+
+Para quem nunca teve infarto, AVC ou stent, a aspirina de rotina deixou de ser recomendada. Isso é o que se chama de prevenção primária: evitar o primeiro evento. Três estudos grandes, publicados em 2018, mudaram a conduta. Os três compararam aspirina 100 mg com placebo.
+
+- **ARRIVE**: 12.546 pessoas com risco cardiovascular moderado e sem diabetes. Infarto, AVC e outros eventos aconteceram em 4,29% com aspirina e em 4,48% com placebo, sem diferença. O sangramento digestivo, a maioria leve, dobrou: 0,97% contra 0,46% ([Gaziano e colaboradores, The Lancet, 2018](https://doi.org/10.1016/S0140-6736(18)31924-X)).
+- **ASCEND**: 15.480 pessoas com diabetes e sem doença cardiovascular. A aspirina reduziu os eventos vasculares graves (8,5% contra 9,6%), mas aumentou o sangramento grave (4,1% contra 3,2%). Para os próprios autores, o sangramento anulou boa parte do benefício ([Bowman e colaboradores, New England Journal of Medicine, 2018](https://doi.org/10.1056/NEJMoa1804988)).
+- **ASPREE**: 19.114 pessoas com 70 anos ou mais. A aspirina não reduziu a doença cardiovascular de forma significativa e aumentou o sangramento grave em 38% ([McNeil e colaboradores, New England Journal of Medicine, 2018](https://doi.org/10.1056/NEJMoa1805819)).
+
+Em quem não tem doença nas artérias, o risco de evento já é baixo. Sobra pouco benefício para a aspirina, e o risco de sangramento continua o mesmo.
+
+## O que dizem as diretrizes?
+
+As diretrizes atuais seguem esses estudos.
+
+- A Força-Tarefa de Serviços Preventivos dos Estados Unidos (USPSTF) recomenda não começar aspirina para prevenção primária a partir dos 60 anos. Entre 40 e 59 anos, com risco cardiovascular de 10% ou mais em dez anos, a decisão é individual. O benefício esperado é pequeno ([Davidson e colaboradores, JAMA, 2022](https://doi.org/10.1001/jama.2022.4983)).
+- Em 2026, o American College of Cardiology publicou um documento sobre antiagregantes. Para ele, nos dados recentes, o uso de rotina na prevenção primária não traz benefício. A aspirina fica reservada para quem tem o maior risco de infarto. Em quem tem alto risco de sangramento, a aspirina faz mais mal do que bem ([Kumbhani e colaboradores, Journal of the American College of Cardiology, 2026](https://doi.org/10.1016/j.jacc.2026.05.037)).
+
+## O escore de cálcio muda a decisão?
+
+Pode ajudar em casos selecionados. O escore de cálcio é uma tomografia rápida, sem contraste, que mede o cálcio nas artérias do coração e mostra se já existe placa. O documento do American College of Cardiology de 2026 cita análises sobre isso. Nelas, um escore de 100 ou mais, e principalmente de 400 ou mais, apontou pessoas com balanço mais favorável para a aspirina.
+
+O mesmo documento lembra que ainda não há estudo randomizado testando aspirina nesse grupo. E, em quem tem alto risco de sangramento, o escore alto não muda a conta. O exame está explicado no artigo sobre o [escore de cálcio](/blog/escore-de-calcio-o-que-e-valores-e-o-que-fazer-com-o-resultado). A placa que ainda não deu sintoma é o tema do artigo sobre [aterosclerose subclínica](/blog/aterosclerose-subclinica-o-que-e-como-detectar-e-o-que-fazer).
+
+No consultório, o escore de cálcio é um dos fatores que uso para decidir sobre a aspirina em quem nunca teve evento, com base nos dados do estudo MESA.
+
+## Posso parar a aspirina por conta própria?
+
+Não. Um estudo sueco acompanhou 601.527 pessoas que usavam aspirina em dose baixa. Quem parou sem ter feito cirurgia e sem ter tido sangramento teve 37% mais eventos cardiovasculares do que quem continuou. O risco subiu logo depois da suspensão ([Sundström e colaboradores, Circulation, 2017](https://doi.org/10.1161/CIRCULATIONAHA.117.028321)).
+
+No consultório, é comum chegar paciente tomando aspirina sem indicação. Se você toma aspirina sem ter tido infarto, AVC ou stent, leve a dúvida para a consulta. Pode ser que ela não faça sentido para você, mas quem decide a suspensão é o médico, conhecendo a sua história.
+
+## E a aspirina na hora do infarto?
+
+Essa é outra situação. Diante de dor no peito com suspeita de infarto, mastigar um comprimido de aspirina pode ajudar enquanto o atendimento de emergência chega. Isso vale se não houver alergia nem sangramento. O que fazer nessa hora está no artigo sobre [infarto: sintomas, prevenção e o que fazer na emergência](/blog/infarto-do-miocardio-sintomas-prevencao-e-o-que-fazer-em-emergencia). Este texto trata do uso todo dia, para prevenção.
+
+## Quando procurar o médico?
+
+- Você toma aspirina por conta própria, sem nunca ter tido infarto, AVC ou stent.
+- Você tem 60 anos ou mais e começou a aspirina sem orientação médica.
+- Você toma aspirina e tem fezes escuras como borra de café, vômito com sangue, manchas roxas sem motivo ou sangramento que demora a parar.
+- Você vai fazer cirurgia ou tratamento dentário e usa aspirina.
+- Você já teve infarto, AVC ou colocou stent e pensa em parar a aspirina.
+
+## Perguntas frequentes sobre aspirina todo dia
+
+**Aspirina infantil serve para o coração?**
+A chamada aspirina infantil tem a dose baixa usada na cardiologia. O nome engana: ela não é recomendada para criança. Para o coração, a indicação é a mesma de qualquer aspirina em dose baixa. Depende de você já ter tido ou não um evento nas artérias.
+
+**Quem tem diabetes deve tomar aspirina?**
+Se já teve infarto, AVC ou stent, sim. Se nunca teve, não de rotina. No estudo ASCEND, em pessoas com diabetes sem doença cardiovascular, a redução de eventos foi em grande parte anulada pelo aumento de sangramento.
+
+**Posso trocar a aspirina pelo clopidogrel?**
+Para quem já teve infarto ou colocou stent, pode. A diretriz europeia de 2024 e a diretriz brasileira de 2025 colocam o clopidogrel como alternativa à aspirina no tratamento de longo prazo. Logo depois do evento, os dois costumam ser usados juntos. A troca é decisão do médico, porque depende do seu histórico e de outros remédios que você usa.
+
+**Tomar aspirina todo dia faz mal ao estômago?**
+Pode fazer. No estudo ARRIVE, o sangramento no estômago e no intestino dobrou com a aspirina. Por isso a aspirina só vale a pena quando o benefício para o coração é claro.
+
+## Conversa no consultório
+
+Se você toma aspirina e não sabe se precisa, ou já teve um evento e quer rever o tratamento, vale conversar. Atendo no consultório em Pinheiros, em São Paulo. A decisão é feita junto com você, pesando o seu risco de infarto, o seu risco de sangramento e a sua preferência.
+
+**Dr. Bruno Mioto**, médico cardiologista · CRM 112.007-SP · RQE 89316 (Cardiologia) · RQE 89317 (Clínica Médica)
+Publicado em 07/12/2026 · Revisado em 07/12/2026
+
+Este artigo é informativo e não substitui a consulta médica.
+
+**Fontes:** Antithrombotic Trialists' (ATT) Collaboration, Aspirin in the primary and secondary prevention of vascular disease: collaborative meta-analysis of individual participant data from randomised trials, Lancet 2009 (doi:10.1016/S0140-6736(09)60503-1). Gaziano JM et al., Use of aspirin to reduce risk of initial vascular events in patients at moderate risk of cardiovascular disease (ARRIVE), Lancet 2018 (doi:10.1016/S0140-6736(18)31924-X). ASCEND Study Collaborative Group (Bowman L et al.), Effects of aspirin for primary prevention in persons with diabetes mellitus, N Engl J Med 2018 (doi:10.1056/NEJMoa1804988). McNeil JJ et al., Effect of aspirin on cardiovascular events and bleeding in the healthy elderly (ASPREE), N Engl J Med 2018 (doi:10.1056/NEJMoa1805819). US Preventive Services Task Force (Davidson KW et al.), Aspirin use to prevent cardiovascular disease, JAMA 2022 (doi:10.1001/jama.2022.4983). Kumbhani DJ et al., Antiplatelet therapy in ASCVD: 2026 ACC Scientific Statement, J Am Coll Cardiol 2026 (doi:10.1016/j.jacc.2026.05.037). Sundström J et al., Low-dose aspirin discontinuation and risk of cardiovascular events, Circulation 2017 (doi:10.1161/CIRCULATIONAHA.117.028321). Vrints C et al., 2024 ESC Guidelines for the management of chronic coronary syndromes, Eur Heart J 2024 (doi:10.1093/eurheartj/ehae177). Cesar LAM et al., Diretriz de Síndrome Coronariana Crônica, Arq Bras Cardiol 2025 (doi:10.36660/abc.20250619). O estudo ARRIVE foi financiado pela Bayer, fabricante da aspirina.`,
   },
 ];
 
