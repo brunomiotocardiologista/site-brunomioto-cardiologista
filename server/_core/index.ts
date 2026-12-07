@@ -49,6 +49,17 @@ async function startServer() {
       "/blog/alimentacao-saudavel-para-o-coracao-o-que-a-ciencia-recomenda",
     "/blog/hipertensao-arterial-inimigo-silencioso":
       "/blog/pressao-alta-o-que-e-hipertensao-arterial-e-como-controlar",
+    // Endereços antigos que o Search Console listava como 404 (07/12/2026)
+    "/blog/hipertensao-arterial-inimigo-silencioso-coracao":
+      "/blog/pressao-alta-o-que-e-hipertensao-arterial-e-como-controlar",
+    "/blog/infarto-como-reconhecer-sinais-o-que-fazer":
+      "/blog/infarto-do-miocardio-sintomas-prevencao-e-o-que-fazer-em-emergencia",
+    "/blog/como-funciona-o-eletrocardiograma":
+      "/blog/eletrocardiograma-o-que-e-para-que-serve-e-quando-fazer",
+    "/blog/check-up-cardiovascular-quando-fazer-o-que-esperar":
+      "/blog/check-up-cardiologico-quando-fazer-e-o-que-esperar",
+    "/blog/avaliacao-pre-operatoria-o-que-cardiologista-avalia":
+      "/blog/avaliacao-pre-operatoria-cardiologica-o-que-e-e-quando-e-necessaria",
   };
   app.use((req, res, next) => {
     const target = SLUG_REDIRECTS[req.path];
