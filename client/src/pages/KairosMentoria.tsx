@@ -24,6 +24,7 @@ const DEPOIMENTOS = [
   { nome: "André", texto: "Ambiente muito rico e acolhedor, que me ajudou a crescer muito e a ter um olhar mais técnico para o meu consultório, além de me deixar sempre motivado a crescer e buscar melhorias no âmbito profissional." },
   { nome: "Carlo", texto: "Mentoria, conteúdo e mentalidade de altíssima qualidade! Parabéns pelo trabalho, Bruno. Deu para perceber o quanto você estava feliz e convicto no que estava fazendo, e acredito que vai ajudar muita gente, assim como me ajudou!" },
   { nome: "Lídia", texto: "A mentoria Kairós ampliou significativamente minha visão sobre o consultório. Além de boas práticas e ferramentas inovadoras, trouxe uma mudança de perspectiva sobre possibilidades de atuação em contextos profissionais que eu não havia pensado. Também entendi como os conceitos de gestão utilizados por grandes empresas podem ser adaptados à realidade de pequenos negócios, tornando nossa atuação mais intencional, organizada e estratégica. Tudo isso num ambiente de muita colaboração, onde encontrei pessoas dispostas a contribuir com suas mais diversas e enriquecedoras vivências." },
+  { nome: "Júlia", texto: "A Kairós foi fundamental durante o processo de abertura e expansão do meu consultório. Temos uma lacuna grande na parte de gestão durante a faculdade e residência, então foi muito proveitoso. Não somente pelas entregas teóricas, mas a tradução em tarefas aplicáveis e mensuráveis. A maturidade que ganhamos durante a mentoria é inexplicável para alguém de fora. É um investimento que vale cada centavo!" },
 ];
 
 export default function KairosMentoria() {
@@ -368,9 +369,9 @@ const cssString = `
 .klp-dep-curto blockquote{font-family:var(--serif); font-size:30px; line-height:1.3; color:var(--navy); margin:auto 0;}
 .klp-dep figcaption{font-family:var(--serif); font-size:20px; color:var(--navy); padding-top:18px; border-top:1px solid rgba(13,27,53,.1);}
 /* O sétimo fecha a grade na largura toda, para não sobrar um card sozinho num canto */
-.klp-dep:last-child{grid-column:span 2;}
+.klp-dep:last-child{grid-column:auto;}
 .klp-dep:last-child blockquote{max-width:760px;}
-@media(max-width:1024px){ .klp-depgrid{grid-template-columns:1fr 1fr;} .klp-dep:last-child{grid-column:auto;} }
+@media(max-width:1024px){ .klp-depgrid{grid-template-columns:1fr 1fr;} .klp-dep:last-child{grid-column:1/-1;} }
 
 /* FORM */
 .klp-signup{background:var(--navy); color:var(--osso);}
