@@ -189,7 +189,7 @@ export default function Home() {
             <div className="flex flex-wrap gap-8 mt-14 pt-10" style={{ borderTop: "1px solid var(--border-fine)" }}>
               {[
                 { value: "15+", label: "Anos de Experiência" },
-                { value: "19K+", label: "Seguidores no Instagram" },
+                { value: "20K+", label: "Seguidores no Instagram" },
                 { value: "USP", label: "Formação" },
               ].map((stat) => (
                 <div key={stat.label}>
@@ -299,8 +299,8 @@ export default function Home() {
                   lineHeight: 1.7,
                 }}
               >
-                Com mais de 19 mil seguidores no Instagram, o Dr. Bruno Mahler Mioto é referência em comunicação médica
-                de qualidade, levando informações sobre saúde cardiovascular de forma clara e acessível ao público.
+                Com mais de 20 mil seguidores no Instagram, o Dr. Bruno Mahler Mioto leva informações sobre saúde
+                cardiovascular de forma clara e acessível ao público.
               </p>
 
               {/* RQE badges */}
