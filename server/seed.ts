@@ -1246,7 +1246,7 @@ Por que o stent muda pouco o risco de infarto? Porque o infarto costuma começar
 
 **Angina que limita a vida, apesar dos remédios.** Aqui a angioplastia tem indicação forte na diretriz brasileira de 2025. O estudo **ORBITA-2** (2023) incluiu 301 pessoas com angina e isquemia comprovada, praticamente sem remédio para angina. Metade recebeu angioplastia e metade um procedimento simulado, sem saber qual tinha recebido. Em 12 semanas, o escore de angina ficou em 2,9 no grupo do stent e em 5,6 no grupo do procedimento simulado. É a evidência mais forte de que o stent alivia o sintoma.
 
-**Anatomia de maior risco.** Em duas situações a diretriz brasileira recomenda a **cirurgia de revascularização**, a ponte de safena e de mamária, para reduzir infarto e aumentar a sobrevida. A primeira é a lesão importante no tronco da coronária esquerda. A segunda é a doença em vários vasos com a força do coração reduzida. Em parte desses casos, quando as lesões são favoráveis, a angioplastia pode ser uma opção.
+**Anatomia de maior risco.** Em três situações a diretriz brasileira recomenda a **[cirurgia de revascularização](/blog/ponte-de-safena-cirurgia-riscos-recuperacao)**, a ponte de safena e de mamária, para reduzir infarto e aumentar a sobrevida. A primeira é a lesão importante no tronco da coronária esquerda. A segunda é a doença em vários vasos com a força do coração reduzida. A terceira são as lesões complexas em vários vasos que atingem o início da descendente anterior. Em parte desses casos, quando as lesões são favoráveis, a angioplastia pode ser uma opção.
 
 **Coração fraco por doença coronária.** Mesmo aqui o stent não é automático. O estudo **REVIVED** (2022) incluiu 700 pacientes com fração de ejeção de 35% ou menos. Somar a angioplastia ao tratamento clínico não reduziu morte nem internação por insuficiência cardíaca: 37,2% contra 38,0%, em cerca de 41 meses.
 
@@ -1669,6 +1669,125 @@ Publicado em 07/12/2026 · Revisado em 07/12/2026
 Este artigo é informativo e não substitui a consulta médica.
 
 **Fontes:** Antithrombotic Trialists' (ATT) Collaboration, Aspirin in the primary and secondary prevention of vascular disease: collaborative meta-analysis of individual participant data from randomised trials, Lancet 2009 (doi:10.1016/S0140-6736(09)60503-1). Gaziano JM et al., Use of aspirin to reduce risk of initial vascular events in patients at moderate risk of cardiovascular disease (ARRIVE), Lancet 2018 (doi:10.1016/S0140-6736(18)31924-X). ASCEND Study Collaborative Group (Bowman L et al.), Effects of aspirin for primary prevention in persons with diabetes mellitus, N Engl J Med 2018 (doi:10.1056/NEJMoa1804988). McNeil JJ et al., Effect of aspirin on cardiovascular events and bleeding in the healthy elderly (ASPREE), N Engl J Med 2018 (doi:10.1056/NEJMoa1805819). US Preventive Services Task Force (Davidson KW et al.), Aspirin use to prevent cardiovascular disease, JAMA 2022 (doi:10.1001/jama.2022.4983). Kumbhani DJ et al., Antiplatelet therapy in ASCVD: 2026 ACC Scientific Statement, J Am Coll Cardiol 2026 (doi:10.1016/j.jacc.2026.05.037). Sundström J et al., Low-dose aspirin discontinuation and risk of cardiovascular events, Circulation 2017 (doi:10.1161/CIRCULATIONAHA.117.028321). Vrints C et al., 2024 ESC Guidelines for the management of chronic coronary syndromes, Eur Heart J 2024 (doi:10.1093/eurheartj/ehae177). Cesar LAM et al., Diretriz de Síndrome Coronariana Crônica, Arq Bras Cardiol 2025 (doi:10.36660/abc.20250619). O estudo ARRIVE foi financiado pela Bayer, fabricante da aspirina.`,
+  },
+  {
+    id: 24,
+    title: "Cirurgia de ponte de safena: como é, riscos e recuperação",
+    slug: "ponte-de-safena-cirurgia-riscos-recuperacao",
+    excerpt: "Como é feita a cirurgia de ponte de safena, quem precisa dela, os riscos reais, como é a recuperação e os cuidados depois, segundo a revisão mais recente.",
+    categoryId: 1,
+    coverImage: "/ponte-de-safena-cover.webp",
+    content: `## O que é a cirurgia de ponte de safena?
+
+A ponte de safena é uma cirurgia que cria um desvio para o sangue passar por cima de uma artéria do coração entupida. O desvio é feito com um pedaço de veia da perna, a safena, ou com uma artéria do próprio tórax, a mamária. É a cirurgia cardíaca mais feita no mundo. O risco de morte na operação fica entre 0,5% e 2% para a maioria dos pacientes ([Gaudino e Sandner, New England Journal of Medicine, 2026](https://doi.org/10.1056/NEJMra2516382)).
+
+O nome técnico é cirurgia de revascularização do miocárdio. "Ponte de safena" virou o nome popular, mas quase toda cirurgia usa também a artéria mamária. Ela é ligada à artéria mais importante do coração, a descendente anterior. As outras pontes costumam ser feitas com a safena.
+
+## Quem precisa da cirurgia?
+
+A cirurgia é indicada quando as lesões nas coronárias são extensas ou estão em pontos de maior risco. A decisão se baseia sobretudo no que o cateterismo mostra.
+
+A [Diretriz Brasileira de Síndrome Coronariana Crônica de 2025](https://doi.org/10.36660/abc.20250619), da Sociedade Brasileira de Cardiologia, recomenda a cirurgia para reduzir infarto e aumentar a sobrevida em três situações:
+
+1. Lesão importante no tronco da coronária esquerda, o primeiro trecho da artéria que irriga a maior parte do coração.
+2. Doença em vários vasos com a força do coração reduzida.
+3. Lesões complexas em vários vasos que atingem o início da descendente anterior, mesmo com a força do coração preservada.
+
+A mesma diretriz diz que o benefício é maior em quem tem diabetes. Nem toda doença coronária precisa de cirurgia: em muitos casos o tratamento com remédios, ou um stent, resolve. Essa decisão está explicada no artigo sobre [stent ou tratamento clínico na doença coronária crônica](/blog/stent-ou-tratamento-clinico-doenca-coronaria-cronica).
+
+## Como é feita a operação?
+
+A técnica padrão segue alguns passos, sempre com anestesia geral:
+
+1. O cirurgião abre o esterno, o osso no meio do peito.
+2. A veia safena é retirada da perna, por um corte aberto ou por endoscopia. A endoscopia é preferida em quem tem mais risco de problema na ferida.
+3. O coração é parado e uma máquina, a circulação extracorpórea, faz o trabalho do coração e do pulmão durante a operação.
+4. A mamária é ligada à descendente anterior, e as safenas, às outras artérias entupidas.
+5. O coração volta a bater e o esterno é fechado com fios de aço.
+
+![Ilustração do coração com a artéria mamária ligada à descendente anterior e duas pontes de safena saindo da aorta até a circunflexa e a coronária direita](/ponte-de-safena-mamaria-coracao.webp)
+
+*Esquema da cirurgia mais comum: a artéria mamária ligada à descendente anterior e duas pontes de safena saindo da aorta até a circunflexa e a coronária direita, cada uma passando por cima de um bloqueio. Ilustração própria, baseada na descrição de Gaudino e Sandner, New England Journal of Medicine, 2026.*
+
+Existem variações, como operar sem a máquina, usar as duas mamárias ou fazer cortes menores. Segundo a revisão do New England Journal of Medicine, nenhuma delas mostrou ganho claro e consistente nos estudos, e a técnica padrão continua sendo a mais usada.
+
+## Quais são os riscos da ponte de safena?
+
+O risco depende sobretudo de quem é operado: idade, força do coração, rins, diabetes e outras doenças. A mortalidade da operação ficou estável nas últimas décadas, mesmo com pacientes mais velhos do que antes. Entre os 55 e os 80 anos, ela cerca de triplica.
+
+As complicações mais conhecidas, com os números da revisão:
+
+- **Fibrilação atrial**, uma arritmia, é a mais frequente: acontece em 20% a 30% dos operados e costuma ser passageira. O que ela é está no artigo sobre [fibrilação atrial](/blog/fibrilacao-atrial-o-que-e-riscos-e-tratamento).
+- **AVC** (acidente vascular cerebral): de 0,5% a 1,5%.
+- **Delirium**, uma confusão mental passageira nos primeiros dias: até 25%, quando é procurado com testes próprios.
+- **Lesão nos rins**: de 15% a 50%. A necessidade de diálise permanente é rara. Vai de 0,2% em quem tem rim normal a mais de 5% em quem já tem doença renal grave.
+- **Problema na ferida** do peito ou da perna: menos de 5%, mais comum com obesidade, diabetes, insuficiência cardíaca ou doença renal.
+
+Nas mulheres, a mortalidade da operação é cerca de 30% maior, por razões que ainda estão sendo estudadas.
+
+Ao mesmo tempo, a revisão lembra que a maioria dos pacientes tem uma redução importante e duradoura dos sintomas e melhora da qualidade de vida.
+
+## Como é a recuperação?
+
+Nos Estados Unidos, a internação dura em média 7 dias. Até 20% dos operados voltam a ser internados nos primeiros 30 dias, mais por infecção da ferida, líquido em volta do pulmão ou arritmia.
+
+Em casa, a melhora vem aos poucos. A angina costuma melhorar em 3 a 6 meses, e a recuperação física fica evidente em cerca de 1 ano. O lado emocional melhora mais devagar. A depressão atinge até 30% dos operados e, quando é tratada, a recuperação também melhora.
+
+A reabilitação cardíaca, com exercício supervisionado, melhora a capacidade física e a qualidade de vida e diminui as reinternações. Os prazos para dirigir, voltar ao trabalho e retomar esforço são combinados com a equipe, de acordo com a evolução de cada paciente.
+
+## Quanto tempo dura uma ponte de safena?
+
+A safena dura menos que as artérias. Pela revisão, cerca de 15% das safenas deixam de funcionar em 1 ano, 30% em 5 anos e até 50% em 10 anos. A mamária e a artéria radial, do braço, falham menos: cerca de 10% em 1 ano e de 20% a 25% em 5 anos.
+
+Por isso a prevenção depois da cirurgia conta tanto. Ela ajuda a manter as pontes abertas e a frear a doença nas outras artérias.
+
+## Quais cuidados depois da cirurgia?
+
+A cirurgia trata as lesões, mas não cura a aterosclerose, que continua nas artérias. Os cuidados depois dela são para a vida toda:
+
+- **Aspirina** em dose baixa, começando nas primeiras horas depois da cirurgia e mantida por tempo indefinido, como recomenda a diretriz brasileira de 2025. Quem deve tomar aspirina está explicado no artigo sobre [aspirina todo dia](/blog/aspirina-todo-dia-quem-deve-tomar).
+- **Estatina** em dose alta, com meta de LDL, o colesterol ruim, bem baixa. A diretriz europeia de cirurgia cardíaca de 2024 fala em LDL abaixo de 55 mg/dL. Como chegar lá está no artigo sobre [estatina e ezetimiba juntas](/blog/estatina-e-ezetimiba-juntas-quando-comecar).
+- **Parar de fumar.** O cigarro continua sendo um dos principais motivos de novos eventos.
+- **Reabilitação cardíaca** e controle do peso.
+
+No primeiro ano, parte dos pacientes usa um segundo antiagregante junto com a aspirina. Essa escolha é do seu médico.
+
+## Como funciona no consultório
+
+Cuido de pacientes com doença coronária crônica há muitos anos e já acompanhei mais de 1.000 pacientes operados de ponte de safena.
+
+## Quando procurar o médico?
+
+- Dor no peito, falta de ar ou palpitação depois da alta.
+- Febre, vermelhidão, secreção ou dor que piora na ferida do peito ou da perna.
+- Inchaço que aumenta, ganho rápido de peso ou falta de ar ao deitar.
+- Tristeza, desânimo ou ansiedade que não passam nas semanas depois da cirurgia.
+- Você recebeu indicação de cirurgia e quer entender as alternativas.
+
+## Perguntas frequentes sobre ponte de safena
+
+**Ponte de safena e ponte de mamária são a mesma coisa?**
+São pontes feitas com materiais diferentes. A de safena usa uma veia da perna, e a de mamária usa uma artéria de dentro do tórax. Na maioria das cirurgias, as duas são usadas juntas.
+
+**A cirurgia é feita com o coração parado?**
+Na técnica padrão, sim. Uma máquina assume o trabalho do coração e do pulmão enquanto as pontes são feitas. Operar com o coração batendo é possível, mas nos estudos grandes não trouxe benefício claro.
+
+**Depois da ponte de safena, ainda preciso tomar remédio?**
+Precisa. A aspirina e a estatina são para a vida toda, e outros remédios dependem de cada caso. São eles que ajudam as pontes a durar e protegem as outras artérias.
+
+**A ponte de safena cura a doença das coronárias?**
+Não. Ela cria um caminho novo para o sangue, mas a aterosclerose continua. Por isso o controle do colesterol, da pressão, do diabetes e o fim do cigarro continuam necessários.
+
+## Conversa no consultório
+
+Se você recebeu indicação de ponte de safena, já foi operado ou quer uma segunda opinião sobre o tratamento, vale conversar. Atendo no consultório em Pinheiros, em São Paulo, e a decisão é feita junto com você, pesando a sua história, os seus exames e a sua preferência.
+
+**Dr. Bruno Mioto**, médico cardiologista · CRM 112.007-SP · RQE 89316 (Cardiologia) · RQE 89317 (Clínica Médica)
+Publicado em 13/12/2026 · Revisado em 13/12/2026
+
+Este artigo é informativo e não substitui a consulta médica.
+
+**Fontes:** Gaudino M, Sandner S, Coronary-artery bypass grafting, N Engl J Med 2026;395:2344-57 (doi:10.1056/NEJMra2516382). Cesar LAM et al., Diretriz de Síndrome Coronariana Crônica, Arq Bras Cardiol 2025 (doi:10.36660/abc.20250619). As recomendações europeias citadas são as da diretriz da European Association for Cardio-Thoracic Surgery de 2024, reproduzidas na revisão de Gaudino e Sandner. Os autores da revisão são cirurgiões e participaram de vários dos estudos que ela cita.`,
   },
 ];
 
