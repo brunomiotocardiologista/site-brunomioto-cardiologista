@@ -116,7 +116,7 @@ async function injectMetaTags(
   // Google le como soft 404. Fica ANTES do bloco de blog e exclui blogMatch de
   // proposito: se o banco cair, o codigo abaixo deixa o artigo passar com 200 e
   // tags genericas, e um post valido nao pode virar 404 por causa disso.
-  const KNOWN_ROUTES = new Set(["/", "/kairosmentoria", "/blog", "/avaliacao", "/links", "/admin", "/404"]);
+  const KNOWN_ROUTES = new Set(["/", "/kairosmentoria", "/blog", "/avaliacao", "/links", "/privacidade", "/admin", "/404"]);
   const normalizedPath = cleanPath.replace(/\/+$/, "") || "/";
   if (!blogMatch && !KNOWN_ROUTES.has(normalizedPath)) {
     return { html: result, status: 404 };

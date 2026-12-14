@@ -11,6 +11,7 @@ import BlogPost from "./pages/BlogPost";
 import KairosMentoria from "./pages/KairosMentoria";
 import Avaliacao from "./pages/Avaliacao";
 import Links from "./pages/Links";
+import Privacidade from "./pages/Privacidade";
 
 function BlogRedirect() {
   useEffect(() => {
@@ -28,6 +29,7 @@ function Router() {
       <Route path="/blog/:slug" component={BlogPost} />
       <Route path="/avaliacao" component={Avaliacao} />
       <Route path="/links" component={Links} />
+      <Route path="/privacidade" component={Privacidade} />
       <Route path="/admin" component={AdminDashboard} />
       <Route path="/404" component={NotFound} />
       <Route component={NotFound} />
