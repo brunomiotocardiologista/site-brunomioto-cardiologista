@@ -1276,7 +1276,7 @@ Quando dois caminhos são bons, digo qual recomendo e por quê, e a escolha é d
 
 **Vale pedir uma segunda opinião?** Sim. Antes de um procedimento programado existe tempo para isso.
 
-Todo paciente faz o tratamento clínico. O stent entra para a angina que não cede ou para as anatomias de maior risco, e a decisão é feita caso a caso. Como **cardiologista em São Paulo**, atendo pacientes com doença coronária crônica no InCor e no consultório, muitas vezes para uma segunda opinião antes de um procedimento.
+Todo paciente faz o tratamento clínico. O stent entra para a angina que não cede ou para as anatomias de maior risco, e a decisão é feita caso a caso. Como **cardiologista em São Paulo**, cuido de pacientes com doença coronária crônica há mais de 20 anos, boa parte deles no InCor. Hoje atendo no consultório, muitas vezes para uma segunda opinião antes de um procedimento.
 
 Este artigo é informativo e não substitui a consulta médica.
 

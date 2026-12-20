@@ -57,8 +57,8 @@ const services = [
 
 const education = [
   { year: "USP", title: "Doutor em Ciências pela USP", desc: "Doutorado em Ciências pela Universidade de São Paulo (FMUSP)" },
-  { year: "USP", title: "Professor Colaborador da USP", desc: "Docente colaborador da Faculdade de Medicina da Universidade de São Paulo" },
-  { year: "InCor", title: "Unidade Clínica de Aterosclerose e Coronariopatia Crônica", desc: "Médico da Unidade Clínica de Aterosclerose e Coronariopatia Crônica do InCor – HCFMUSP" },
+  { year: "2006", title: "Especialização em Cardiologia no InCor", desc: "Residência de especialização no Instituto do Coração (InCor) do HCFMUSP, de 2006 a 2008" },
+  { year: "InCor", title: "Mais de 20 anos no InCor-HCFMUSP", desc: "Médico assistente da Unidade Clínica de Aterosclerose e Coronariopatia Crônica, onde comandou a enfermaria de coronariopatia crônica e ensinou residentes, até dezembro de 2026" },
 ];
 
 export default function Home() {
@@ -188,7 +188,7 @@ export default function Home() {
             {/* Stats */}
             <div className="flex flex-wrap gap-8 mt-14 pt-10" style={{ borderTop: "1px solid var(--border-fine)" }}>
               {[
-                { value: "15+", label: "Anos de Experiência" },
+                { value: "20+", label: "Anos de Experiência" },
                 { value: "20K+", label: "Seguidores no Instagram" },
                 { value: "USP", label: "Formação" },
               ].map((stat) => (
@@ -286,8 +286,8 @@ export default function Home() {
                   lineHeight: 1.8,
                 }}
               >
-                Médico cardiologista e clínico geral, Doutor em Ciências pela Universidade de São Paulo (USP) e Professor Colaborador da FMUSP.
-                Atua na Unidade Clínica de Aterosclerose e Coronariopatia Crônica do InCor – HCFMUSP.
+                Médico cardiologista e clínico geral, Doutor em Ciências pela Universidade de São Paulo (USP). Foram mais de 20 anos
+                no InCor-HCFMUSP, onde comandou a enfermaria de coronariopatia crônica e ensinou residentes.
               </p>
 
               <p

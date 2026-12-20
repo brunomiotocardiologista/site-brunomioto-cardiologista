@@ -182,10 +182,10 @@ export default function KairosMentoria() {
           <div className="klp-about-copy">
             <div className="klp-eyebrow">Quem conduz</div>
             <h2>Dr. Bruno Mahler Mioto</h2>
-            <p>Médico cardiologista pelo Instituto do Coração (InCor) do HCFMUSP, com atuação em prevenção cardiovascular e doença arterial coronária crônica, vida acadêmica ativa e consultório próprio.</p>
+            <p>Médico cardiologista, Doutor em Ciências pela USP, com mais de 20 anos no Instituto do Coração (InCor) do HCFMUSP. Atua em prevenção cardiovascular e doença arterial coronária crônica, com consultório próprio.</p>
             <p>A Kairós nasce do que ele gostaria que existisse quando começou: alguém que já construiu uma prática médica de verdade e pode encurtar o caminho de quem está começando agora.</p>
             <ul className="klp-creds">
-              <li>Cardiologista pelo InCor — HCFMUSP</li>
+              <li>Mais de 20 anos no InCor-HCFMUSP</li>
               <li>Atuação em prevenção cardiovascular e cardiometabolismo</li>
               <li>Experiência em consultório, carreira acadêmica e ensino</li>
               <li>Produção de conteúdo científico para médicos e pacientes</li>
