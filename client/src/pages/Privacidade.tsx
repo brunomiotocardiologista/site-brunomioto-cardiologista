@@ -7,7 +7,7 @@ import { useEffect } from "react";
    Ao mudar qualquer coleta de dados no site, atualizar esta página
    e a data em ATUALIZADA_EM.
    ===================================================================== */
-const ATUALIZADA_EM = "14 de dezembro de 2026";
+const ATUALIZADA_EM = "31 de dezembro de 2026";
 const EMAIL = "brunomioto@gmail.com";
 
 export default function Privacidade() {
@@ -58,6 +58,10 @@ export default function Privacidade() {
                 WhatsApp, e-mail, momento da carreira e o desafio que você descrever.
               </li>
               <li>
+                <strong>Pedido de entrada na Kairós Comunidade</strong> (/kairosmentoria):
+                nome, WhatsApp, e-mail, profissão e registro no conselho.
+              </li>
+              <li>
                 <strong>Contato por WhatsApp, telefone ou e-mail</strong>: o que você mandar
                 na conversa. Esses canais pertencem às empresas que os operam e seguem também
                 a política de privacidade delas.
@@ -66,7 +70,8 @@ export default function Privacidade() {
                 <strong>Dados técnicos de acesso</strong>: como em qualquer site, o servidor
                 registra dados como endereço IP, navegador e página acessada, para segurança
                 e funcionamento. O site não usa cookies de publicidade nem ferramentas de
-                rastreamento de visitantes.
+                rastreamento de visitantes. O player do Spotify, na página da Kairós, só carrega
+                depois do seu clique e segue a política de privacidade do Spotify.
               </li>
             </ul>
             <p className="pv-aviso">
@@ -107,7 +112,7 @@ export default function Privacidade() {
                 publicar depoimentos, só com a sua autorização expressa e nunca com o nome
                 completo;
               </li>
-              <li>responder interessados na Kairós Mentoria;</li>
+              <li>responder interessados na Kairós Mentoria e enviar o convite da Kairós Comunidade;</li>
               <li>manter o site e as contas de Instagram funcionando com segurança.</li>
             </ul>
             <p>

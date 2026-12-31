@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 /* =====================================================================
    KAIRÓS — Landing da mentoria (/kairosmentoria)
@@ -12,6 +12,8 @@ import { useEffect } from "react";
    ===================================================================== */
 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/mbdnzjlk";
+
+const SPOTIFY_SHOW = "0vUXIYI80xlNUGwccpHebu";
 
 // Depoimentos dos mentorados, na ordem e com o texto exatamente como aprovado.
 // Só o primeiro nome: este arquivo vai para um repositório público.
@@ -30,6 +32,9 @@ const DEPOIMENTOS = [
 ];
 
 export default function KairosMentoria() {
+  // O player do Spotify usa cookies próprios, então só carrega depois do clique.
+  const [playerAberto, setPlayerAberto] = useState(false);
+
   useEffect(() => {
     document.title = "Kairós — Mentoria para Médicos | Dr. Bruno Mioto";
     const link = document.createElement("link");
@@ -37,7 +42,15 @@ export default function KairosMentoria() {
     link.href =
       "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&family=Manrope:wght@300;400;500;600;700&display=swap";
     document.head.appendChild(link);
-    window.scrollTo(0, 0);
+    // Permite chegar direto na seção, ex.: /kairosmentoria#comunidade.
+    // Repete quando as fontes chegam, porque elas mudam a altura da página.
+    const irParaSecao = () => {
+      const alvo = window.location.hash && document.getElementById(window.location.hash.slice(1));
+      if (alvo) alvo.scrollIntoView();
+      return !!alvo;
+    };
+    if (irParaSecao()) link.onload = () => { document.fonts.ready.then(irParaSecao); };
+    else window.scrollTo(0, 0);
     return () => {
       document.head.removeChild(link);
     };
@@ -253,6 +266,77 @@ export default function KairosMentoria() {
         </div>
       </section>
 
+      {/* COMUNIDADE E PODCAST: conteúdo gratuito, sem preço nem chamada de venda.
+          O link do grupo não fica na página: o Bruno lê o pedido e envia o convite. */}
+      <section className="klp-com" id="comunidade">
+        <div className="klp-wrap klp-com-grid">
+          <div>
+            <div className="klp-eyebrow">Conteúdo gratuito</div>
+            <h2>Comece pela <span className="serif-it">comunidade.</span></h2>
+            <p>
+              A Kairós Comunidade é um grupo no WhatsApp para médicos e outros profissionais de saúde que querem
+              cuidar melhor do consultório, da carreira e da gestão. O conteúdo chega toda semana, e quem está no
+              grupo ajuda a escolher os próximos temas.
+            </p>
+            <div className="klp-pod">
+              {playerAberto ? (
+                <iframe
+                  title="Podcast Kairós no Spotify"
+                  src={`https://open.spotify.com/embed/show/${SPOTIFY_SHOW}`}
+                  width="100%"
+                  height="352"
+                  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                />
+              ) : (
+                <div className="klp-podcard">
+                  <img src="/kairos-podcast-capa.webp" alt="Capa do podcast Kairós: consultório, carreira e IA na prática" width="150" height="150" loading="lazy" />
+                  <div>
+                    <h3>Podcast Kairós</h3>
+                    <p>Consultório, carreira e IA na prática, em episódios curtos para ouvir no carro ou entre um paciente e outro.</p>
+                    <button type="button" className="klp-btn klp-btn-navy" onClick={() => setPlayerAberto(true)}>Ouvir aqui</button>
+                    <a href={`https://open.spotify.com/show/${SPOTIFY_SHOW}`} target="_blank" rel="noopener noreferrer">Abrir no Spotify</a>
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
+          <form action={FORMSPREE_ENDPOINT} method="POST">
+            <input type="hidden" name="_subject" value="Kairós Comunidade: pedido de entrada" />
+            <input type="hidden" name="origem" value="Comunidade" />
+            <h3>Peça para entrar</h3>
+            <div className="klp-field">
+              <label htmlFor="com-nome">Nome completo</label>
+              <input id="com-nome" type="text" name="nome" autoComplete="name" placeholder="Seu nome" required />
+            </div>
+            <div className="klp-row2">
+              <div className="klp-field">
+                <label htmlFor="com-whatsapp">WhatsApp</label>
+                <input id="com-whatsapp" type="tel" name="whatsapp" autoComplete="tel" placeholder="(11) 90000-0000" required />
+              </div>
+              <div className="klp-field">
+                <label htmlFor="com-email">E-mail</label>
+                <input id="com-email" type="email" name="email" autoComplete="email" placeholder="seu@email.com" required />
+              </div>
+            </div>
+            <div className="klp-row2">
+              <div className="klp-field">
+                <label htmlFor="com-profissao">Profissão</label>
+                <input id="com-profissao" type="text" name="profissao" placeholder="Ex.: nutricionista" required />
+              </div>
+              <div className="klp-field">
+                <label htmlFor="com-registro">Registro no conselho</label>
+                <input id="com-registro" type="text" name="registro" placeholder="Ex.: CRM 000000-SP" required />
+              </div>
+            </div>
+            <button type="submit" className="klp-btn klp-btn-gold klp-btn-full">Pedir para entrar</button>
+            <p className="klp-formnote">
+              O Bruno lê os pedidos e envia o convite pelo WhatsApp. Seus dados são usados só para isso, como explica a{" "}
+              <a href="/privacidade">política de privacidade</a>.
+            </p>
+          </form>
+        </div>
+      </section>
+
       {/* FOOTER */}
       <footer className="klp-footer">
         <div className="klp-wrap">
@@ -263,7 +347,7 @@ export default function KairosMentoria() {
           <a className="ig" href="https://instagram.com/brunomioto.mentoria" target="_blank" rel="noopener noreferrer">@brunomioto.mentoria</a>
         </div>
         <div className="klp-wrap klp-crm">
-          Dr. Bruno Mahler Mioto · CRM: 112.007-SP · RQE: 89316
+          Dr. Bruno Mahler Mioto · CRM: 112.007-SP · RQE: 89316 (Cardiologia) · RQE: 89317 (Clínica Médica)
         </div>
       </footer>
     </div>
@@ -390,6 +474,25 @@ const cssString = `
 .klp-row2{display:grid; grid-template-columns:1fr 1fr; gap:20px;}
 .klp-formnote{text-align:center; font-size:13px; color:rgba(247,245,241,.5); margin-top:18px;}
 
+/* COMUNIDADE */
+.klp-com{background:var(--osso);}
+.klp-com-grid{display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start;}
+.klp-com h2{font-size:44px; color:var(--navy); margin-bottom:20px;}
+.klp-com p{font-size:17px; color:#38404F;}
+.klp-com h3{font-size:26px; color:var(--navy);}
+.klp-pod{margin-top:36px;}
+.klp-pod iframe{border:0; border-radius:12px; display:block;}
+.klp-podcard{display:flex; gap:22px; align-items:flex-start; border-top:1px solid rgba(13,27,53,.14); padding-top:28px;}
+.klp-podcard img{width:150px; height:150px; flex-shrink:0; border-radius:3px; display:block;}
+.klp-podcard p{font-size:15.5px; margin:8px 0 16px;}
+.klp-podcard a{display:inline-block; font-size:14px; font-weight:600; color:var(--navy); padding:12px 0; margin-left:18px;}
+.klp-btn-navy{background:var(--navy); color:var(--osso); padding:12px 22px; font-size:14px; font-family:var(--sans);}
+.klp-btn-navy:hover{background:#1A2C52;}
+.klp-com form{background:var(--navy); border-radius:3px; padding:38px 34px;}
+.klp-com form h3{color:var(--osso); margin-bottom:24px;}
+.klp-com .klp-formnote{font-size:13px; color:rgba(247,245,241,.7);}
+.klp-com .klp-formnote a{color:var(--gold-soft);}
+
 /* FOOTER */
 .klp-footer{background:#091223; color:rgba(247,245,241,.5); padding:56px 0 40px;}
 .klp-footer .klp-wrap{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:24px;}
@@ -408,14 +511,18 @@ const cssString = `
   .klp-hero-photo{display:none;}
   .klp-hero h1{font-size:44px;}
   .klp-lead{font-size:18px;}
-  .klp-concept h2,.klp-forwho h2,.klp-pillars h2,.klp-includes h2,.klp-signup h2{font-size:32px;}
+  .klp-concept h2,.klp-forwho h2,.klp-pillars h2,.klp-includes h2,.klp-signup h2,.klp-com h2{font-size:32px;}
+  .klp-com-grid{grid-template-columns:1fr; gap:44px;}
+  .klp-com form{padding:30px 22px;}
+  .klp-podcard img{width:96px; height:96px;}
+  .klp-podcard a{display:block; margin-left:0;}
   .klp-grid2{grid-template-columns:1fr;}
   .klp-cell:first-child{border-right:none; border-bottom:1px solid rgba(13,27,53,.14);}
   .klp-pcards{grid-template-columns:1fr;}
   .klp-ilist{grid-template-columns:1fr;}
   .klp-about-grid{grid-template-columns:1fr; gap:32px;}
   .klp-about-photo{order:2;}
-  .klp-row2{grid-template-columns:1fr;}
+  .klp-row2{grid-template-columns:1fr; gap:0;}
   .klp-deps h2{font-size:32px; margin-bottom:36px;}
   .klp-depgrid{grid-template-columns:1fr;}
   .klp-brand .wm{font-size:17px;}
