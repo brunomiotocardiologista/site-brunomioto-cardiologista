@@ -34,6 +34,7 @@ echo ""
 echo "Validando o seed.ts..."
 node scripts/validar-seed.mjs || parar "O seed.ts tem problema. Publicar assim pode derrubar o site."
 node --experimental-strip-types --check server/seed.ts || parar "O seed.ts tem erro de sintaxe."
+node scripts/gerar-kairos-artigos.mjs --conferir || parar "Os artigos da Kairós têm problema (lista acima)."
 
 # 1. Commit do que mudou na pasta, se houver
 if [ -n "$(git status --porcelain)" ]; then

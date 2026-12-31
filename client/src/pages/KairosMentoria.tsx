@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import ARTIGOS from "@shared/kairos-artigos-indice.json";
 
 /* =====================================================================
    KAIRÓS — Landing da mentoria (/kairosmentoria)
@@ -12,6 +13,11 @@ import { useEffect, useState } from "react";
    ===================================================================== */
 
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/mbdnzjlk";
+
+// Mesmo título no navegador e no HTML do servidor (server/kairos-html.tsx).
+// Este componente também roda no servidor: nada de window ou document fora de
+// useEffect ou de clique.
+export const KAIROS_TITULO = "Kairós: mentoria para médicos | Dr. Bruno Mioto";
 
 const SPOTIFY_SHOW = "0vUXIYI80xlNUGwccpHebu";
 
@@ -36,7 +42,7 @@ export default function KairosMentoria() {
   const [playerAberto, setPlayerAberto] = useState(false);
 
   useEffect(() => {
-    document.title = "Kairós — Mentoria para Médicos | Dr. Bruno Mioto";
+    document.title = KAIROS_TITULO;
     const link = document.createElement("link");
     link.rel = "stylesheet";
     link.href =
@@ -337,6 +343,21 @@ export default function KairosMentoria() {
         </div>
       </section>
 
+      {/* ARTIGOS: aparece sozinha quando existe artigo aprovado */}
+      {ARTIGOS.length > 0 && (
+        <section className="klp-arts" id="artigos">
+          <div className="klp-wrap">
+            <h2>Artigos</h2>
+            <ul>
+              {(ARTIGOS as { slug: string; title: string }[]).slice(0, 5).map((a) => (
+                <li key={a.slug}><a href={`/kairosmentoria/artigos/${a.slug}`}>{a.title}</a></li>
+              ))}
+            </ul>
+            <a className="klp-arts-todos" href="/kairosmentoria/artigos">Ver todos os artigos</a>
+          </div>
+        </section>
+      )}
+
       {/* FOOTER */}
       <footer className="klp-footer">
         <div className="klp-wrap">
@@ -493,6 +514,15 @@ const cssString = `
 .klp-com .klp-formnote{font-size:13px; color:rgba(247,245,241,.7);}
 .klp-com .klp-formnote a{color:var(--gold-soft);}
 
+/* ARTIGOS */
+.klp-arts{background:var(--osso); border-top:1px solid rgba(13,27,53,.1);}
+.klp-arts h2{font-size:44px; color:var(--navy); margin-bottom:28px;}
+.klp-arts ul{list-style:none;}
+.klp-arts li{border-top:1px solid rgba(13,27,53,.14);}
+.klp-arts li a{display:block; font-family:var(--serif); font-size:24px; line-height:1.35; color:var(--navy); text-decoration:none; padding:22px 0;}
+.klp-arts li a:hover{color:#7D6136;}
+.klp-arts-todos{display:inline-block; margin-top:20px; padding:8px 0; font-weight:600; font-size:15px; color:var(--navy);}
+
 /* FOOTER */
 .klp-footer{background:#091223; color:rgba(247,245,241,.5); padding:56px 0 40px;}
 .klp-footer .klp-wrap{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:24px;}
@@ -504,14 +534,14 @@ const cssString = `
   font-size:12.5px; letter-spacing:.06em; color:rgba(247,245,241,.42); text-align:center; display:block;}
 
 @media(max-width:820px){
-  .kairos-lp section{padding:64px 0;}
+  .kairos-lp section{padding:64px 0; scroll-margin-top:28px;}
   .klp-wrap{padding:0 22px;}
   .klp-hero{padding:120px 0 70px;}
   .klp-hero-grid{grid-template-columns:1fr;}
   .klp-hero-photo{display:none;}
   .klp-hero h1{font-size:44px;}
   .klp-lead{font-size:18px;}
-  .klp-concept h2,.klp-forwho h2,.klp-pillars h2,.klp-includes h2,.klp-signup h2,.klp-com h2{font-size:32px;}
+  .klp-concept h2,.klp-forwho h2,.klp-pillars h2,.klp-includes h2,.klp-signup h2,.klp-com h2,.klp-arts h2{font-size:32px;}
   .klp-com-grid{grid-template-columns:1fr; gap:44px;}
   .klp-com form{padding:30px 22px;}
   .klp-podcard img{width:96px; height:96px;}

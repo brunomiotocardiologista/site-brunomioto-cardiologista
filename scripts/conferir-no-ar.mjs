@@ -6,6 +6,8 @@
 // Para cada post: responde 200, <title> e canonical certos, texto do
 // artigo no HTML (o Google lê daqui, ver seção 4a do guia de
 // infraestrutura), capa abrindo como imagem e slug presente no sitemap.
+// Para a Kairós: a página da mentoria e cada artigo de
+// shared/kairos-artigos.json, com título, canonical, texto e sitemap.
 // Para o site: robots.txt ainda libera /api/trpc/.
 //
 // Só lê o site pela internet. NUNCA conecta no banco.
@@ -34,6 +36,8 @@ const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "conferir-no-ar-")),
 fs.writeFileSync(tmp, fonte.slice(ini, fim + 3) + "\nexport default POSTS;\n");
 const POSTS = (await import(pathToFileURL(tmp).href)).default;
 fs.rmSync(path.dirname(tmp), { recursive: true, force: true });
+
+const KAIROS = JSON.parse(fs.readFileSync(path.join(RAIZ, "shared/kairos-artigos.json"), "utf8"));
 
 // Igual ao escapeHtml de server/_core/vite.ts
 const esc = (s) =>
@@ -79,6 +83,33 @@ async function conferirTudo() {
     if (capa.status !== 200 || !capa.tipo.startsWith("image/"))
       problemas.push(`${nome}: capa ${p.coverImage} respondeu ${capa.status} ${capa.tipo}`);
   }
+
+  const paginas = [{ caminho: "/kairosmentoria", titulo: "Kairós: mentoria para médicos | Dr. Bruno Mioto" }];
+  if (KAIROS.length)
+    paginas.push({ caminho: "/kairosmentoria/artigos", titulo: "Artigos sobre consultório e carreira | Kairós Mentoria" });
+  for (const a of KAIROS)
+    paginas.push({ caminho: `/kairosmentoria/artigos/${a.slug}`, titulo: `${a.title} | Kairós Mentoria`, desc: a.description, capa: `/kairos-artigo-${a.slug}.webp` });
+  for (const { caminho, titulo, desc, capa } of paginas) {
+    const url = SITE + caminho;
+    const pg = await buscar(url);
+    if (pg.status !== 200) {
+      problemas.push(`${caminho}: respondeu ${pg.status}`);
+      continue;
+    }
+    const h = pg.texto;
+    if (!h.includes(`<title>${esc(titulo)}</title>`)) problemas.push(`${caminho}: <title> errado`);
+    if (!h.includes(`<link rel="canonical" href="${url}" />`)) problemas.push(`${caminho}: canonical errado`);
+    if (capa) {
+      const img = await buscar(SITE + capa);
+      if (img.status !== 200 || !img.tipo.startsWith("image/")) problemas.push(`${caminho}: a capa não abre`);
+      if (!h.includes(`<meta property="og:image" content="${SITE}${capa}"`)) problemas.push(`${caminho}: capa errada no compartilhamento`);
+    }
+    if (h.includes('<div id="root"></div>')) problemas.push(`${caminho}: o texto não está no HTML`);
+    if (desc && !h.includes(`<meta name="description" content="${esc(desc)}"`))
+      problemas.push(`${caminho}: description diferente do artigo aprovado`);
+    if (sitemap.status === 200 && !sitemap.texto.includes(`<loc>${url}</loc>`))
+      problemas.push(`${caminho}: não está no sitemap`);
+  }
   return problemas;
 }
 
@@ -100,4 +131,4 @@ if (problemas.length) {
   for (const pr of problemas) console.error("  - " + pr);
   process.exit(1);
 }
-console.log(`No ar e completo: ${POSTS.length} posts com texto no HTML, capa, canonical e sitemap conferidos.`);
+console.log(`No ar e completo: ${POSTS.length} posts com texto no HTML, capa, canonical e sitemap conferidos, mais a página da Kairós e ${KAIROS.length} artigo(s) dela.`);

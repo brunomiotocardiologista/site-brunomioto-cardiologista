@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { lazy, Suspense, useEffect } from "react";
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
@@ -13,6 +13,14 @@ import Avaliacao from "./pages/Avaliacao";
 import Links from "./pages/Links";
 import Privacidade from "./pages/Privacidade";
 
+// Carregam só quando abertas: o texto dos artigos não pesa no resto do site
+const KairosArtigosLista = lazy(() =>
+  import("./pages/KairosArtigos").then((m) => ({ default: m.KairosArtigosLista }))
+);
+const KairosArtigo = lazy(() =>
+  import("./pages/KairosArtigos").then((m) => ({ default: m.KairosArtigo }))
+);
+
 function BlogRedirect() {
   useEffect(() => {
     window.location.replace("/#blog");
@@ -25,6 +33,12 @@ function Router() {
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/kairosmentoria" component={KairosMentoria} />
+      <Route path="/kairosmentoria/artigos">
+        <Suspense fallback={null}><KairosArtigosLista /></Suspense>
+      </Route>
+      <Route path="/kairosmentoria/artigos/:slug">
+        {(params) => <Suspense fallback={null}><KairosArtigo slug={params.slug} /></Suspense>}
+      </Route>
       <Route path="/blog" component={BlogRedirect} />
       <Route path="/blog/:slug" component={BlogPost} />
       <Route path="/avaliacao" component={Avaliacao} />

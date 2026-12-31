@@ -9,6 +9,7 @@ import { marked } from "marked";
 import viteConfig from "../../vite.config";
 import { getDb } from "../db";
 import { blogPosts } from "../../drizzle/schema";
+import { paginaKairos } from "../kairos-html";
 
 const SITE_BASE_URL = "https://brunomiotocardiologista.com";
 
@@ -88,6 +89,61 @@ ${links ? `<h2>Outros artigos</h2><ul>${links}</ul>` : ""}
 </article>`;
 }
 
+/** Título, descrição, dados estruturados e texto das páginas da Kairós. */
+function injectKairos(html: string, caminho: string): { html: string; status: number } {
+  let pagina: ReturnType<typeof paginaKairos>;
+  try {
+    pagina = paginaKairos(caminho);
+  } catch (err) {
+    // Falha ao montar o texto não pode derrubar a página: o React ainda a mostra
+    console.error("Error rendering Kairos page:", err);
+    return { html, status: 200 };
+  }
+  if (!pagina) return { html, status: 404 };
+
+  const url = SITE_BASE_URL + caminho;
+  const title = escapeHtml(pagina.title);
+  const desc = escapeHtml(pagina.description);
+  // Callback e não string em todo replace: "$" no texto viraria padrão
+  const troca = (re: RegExp, novo: string) => {
+    html = html.replace(re, () => novo);
+  };
+  troca(/<link rel="canonical" href="[^"]*" \/>/, `<link rel="canonical" href="${url}" />`);
+  troca(/<title>[^<]*<\/title>/, `<title>${title}</title>`);
+  troca(/<meta name="description" content="[^"]*"/, `<meta name="description" content="${desc}"`);
+  troca(/<meta property="og:url" content="[^"]*"/, `<meta property="og:url" content="${url}"`);
+  troca(/<meta property="og:title" content="[^"]*"/, `<meta property="og:title" content="${title}"`);
+  troca(/<meta property="og:description" content="[^"]*"/, `<meta property="og:description" content="${desc}"`);
+  troca(/<meta name="twitter:title" content="[^"]*"/, `<meta name="twitter:title" content="${title}"`);
+  troca(/<meta name="twitter:description" content="[^"]*"/, `<meta name="twitter:description" content="${desc}"`);
+
+  if (pagina.artigo) {
+    troca(/<meta property="og:type" content="[^"]*"/, `<meta property="og:type" content="article"`);
+    const capa = `${SITE_BASE_URL}/kairos-artigo-${pagina.artigo.slug}.webp`;
+    troca(/<meta property="og:image" content="[^"]*"/, `<meta property="og:image" content="${capa}"`);
+    troca(/<meta property="og:image:height" content="[^"]*"/, `<meta property="og:image:height" content="630"`);
+    troca(/<meta property="og:image:alt" content="[^"]*"/, `<meta property="og:image:alt" content="${escapeHtml(pagina.artigo.title)}"`);
+    troca(/<meta name="twitter:image" content="[^"]*"/, `<meta name="twitter:image" content="${capa}"`);
+    const ld = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      headline: pagina.artigo.title,
+      image: capa,
+      description: pagina.description,
+      url,
+      mainEntityOfPage: url,
+      inLanguage: "pt-BR",
+      datePublished: pagina.artigo.publicado,
+      dateModified: pagina.artigo.revisado,
+      author: { "@id": `${SITE_BASE_URL}/#physician` },
+      publisher: { "@id": `${SITE_BASE_URL}/#clinic` },
+    }).replace(/</g, "\\u003c");
+    troca(/<\/head>/, `<script type="application/ld+json">${ld}</script></head>`);
+  }
+  troca(/<div id="root"><\/div>/, `<div id="root">${pagina.body}</div>`);
+  return { html, status: 200 };
+}
+
 /**
  * For blog post routes, queries the DB and injects correct meta tags
  * (title, description, canonical, OG, Twitter) server-side so Googlebot
@@ -118,6 +174,12 @@ async function injectMetaTags(
   // tags genericas, e um post valido nao pode virar 404 por causa disso.
   const KNOWN_ROUTES = new Set(["/", "/kairosmentoria", "/blog", "/avaliacao", "/links", "/privacidade", "/admin", "/404"]);
   const normalizedPath = cleanPath.replace(/\/+$/, "") || "/";
+
+  // Kairós: landing e artigos, com título e texto próprios no HTML. Não usam o
+  // banco. Endereço que não existe em /kairosmentoria/artigos responde 404.
+  if (normalizedPath === "/kairosmentoria" || normalizedPath.startsWith("/kairosmentoria/artigos")) {
+    return injectKairos(result, normalizedPath);
+  }
   if (!blogMatch && !KNOWN_ROUTES.has(normalizedPath)) {
     return { html: result, status: 404 };
   }

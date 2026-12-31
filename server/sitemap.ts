@@ -2,6 +2,7 @@ import { Express } from "express";
 import { getDb } from "./db";
 import { blogPosts } from "../drizzle/schema";
 import { eq, desc } from "drizzle-orm";
+import ARTIGOS_KAIROS from "../shared/kairos-artigos.json";
 
 const BASE_URL = "https://brunomiotocardiologista.com";
 
@@ -22,7 +23,18 @@ export function registerSitemapRoutes(app: Express) {
 
       const staticPages = [
         { url: "/", priority: "1.0", changefreq: "weekly", lastmod: today },
+        { url: "/kairosmentoria", priority: "0.8", changefreq: "monthly", lastmod: today },
       ];
+
+      const kairos = ARTIGOS_KAIROS as { slug: string; revisado: string }[];
+      if (kairos.length)
+        staticPages.push({ url: "/kairosmentoria/artigos", priority: "0.6", changefreq: "monthly", lastmod: kairos[0].revisado });
+      const kairosEntries = kairos.map((a) => ({
+        url: `/kairosmentoria/artigos/${a.slug}`,
+        priority: "0.6",
+        changefreq: "monthly",
+        lastmod: a.revisado,
+      }));
 
       const blogEntries = posts.map((p) => ({
         url: `/blog/${p.slug}`,
@@ -33,7 +45,7 @@ export function registerSitemapRoutes(app: Express) {
           : today,
       }));
 
-      const allEntries = [...staticPages, ...blogEntries];
+      const allEntries = [...staticPages, ...kairosEntries, ...blogEntries];
 
       const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
