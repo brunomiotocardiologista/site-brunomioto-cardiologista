@@ -263,13 +263,13 @@ As metas de LDL são **individualizadas** de acordo com o risco cardiovascular g
 | Risco intermediário | < 100 mg/dL |
 | Alto risco | < 70 mg/dL |
 | Risco muito alto (ex: pós-infarto) | < 50 mg/dL |
-| Risco extremo (novo evento em uso de estatina) | < 40 mg/dL |
+| Risco extremo (mais de um evento grave, ou um evento somado a outras condições de alto risco) | < 40 mg/dL |
 
-Por isso, saber apenas que o colesterol está "alterado" não é suficiente. O que importa é saber **qual é a sua meta**, dado o seu perfil de risco. Um LDL de 90 mg/dL pode ser ótimo para uma pessoa de baixo risco e insuficiente para um paciente pós-infarto.
+Por isso, saber apenas que o colesterol está "alterado" não é suficiente. O que importa é saber **qual é a sua meta**, dado o seu perfil de risco. Um LDL de 90 mg/dL pode ser ótimo para uma pessoa de baixo risco e insuficiente para um paciente pós-infarto. Se você está com o exame na mão, veja [o que significa cada valor de LDL](/blog/ldl-100-130-160-e-normal).
 
 ## Como calcular o risco cardiovascular?
 
-O risco cardiovascular é calculado com base em vários fatores: idade, sexo, pressão arterial, colesterol, tabagismo, diabetes, histórico familiar. Existem escores validados (como o Escore de Risco Global ou o Pooled Cohort Equations) que estimam a probabilidade de um evento cardiovascular nos próximos 10 anos.
+O risco cardiovascular é calculado com base em vários fatores: idade, sexo, pressão arterial, colesterol, tabagismo, diabetes, histórico familiar. A [Diretriz Brasileira de Dislipidemias de 2025](https://doi.org/10.36660/abc.20250640) recomenda a calculadora PREVENT, que estima a probabilidade de um evento cardiovascular nos próximos 10 anos em pessoas de 30 a 79 anos.
 
 Essa estratificação é feita pelo **cardiologista** e determina quão agressivo deve ser o tratamento.
 
@@ -736,7 +736,9 @@ As diretrizes cardiovasculares estabelecem metas individualizadas de acordo com 
 | Risco intermediário | < 100 mg/dL |
 | Alto risco | < 70 mg/dL |
 | Risco muito alto (ex: pós-infarto) | < 50 mg/dL |
-| Risco extremo (novo evento em uso de estatina) | < 40 mg/dL |
+| Risco extremo (mais de um evento grave, ou um evento somado a outras condições de alto risco) | < 40 mg/dL |
+
+O artigo sobre [LDL de 100, 130 ou 160](/blog/ldl-100-130-160-e-normal) explica como ler o seu exame.
 
 Cada redução de 1 mmol/L no LDL reduz o risco de eventos cardiovasculares maiores em cerca de 22%. Quanto mais baixo o LDL — especialmente em pacientes de alto risco —, maior a proteção.
 
@@ -1453,7 +1455,7 @@ Não pare nem mude a dose por conta própria. Se aparecer um efeito que incomoda
 ## Quando procurar o médico
 
 - Seu exame mostrou LDL alto e você nunca conversou sobre tratamento.
-- Você já teve infarto, AVC, stent ou cirurgia de ponte de safena e não sabe qual é a sua meta de LDL.
+- Você já teve infarto, AVC, stent ou cirurgia de ponte de safena e não sabe [qual é a sua meta de LDL](/blog/ldl-100-130-160-e-normal).
 - Uma angiotomografia ou um [escore de cálcio](/blog/escore-de-calcio-o-que-e-valores-e-o-que-fazer-com-o-resultado) mostrou placa nas coronárias.
 - Você toma estatina e sente dor muscular que atrapalha a rotina.
 - Você sente dor ou aperto no peito ao fazer esforço. Dor no peito forte, que não passa em repouso, é motivo para ir ao pronto-socorro.
@@ -1807,6 +1809,116 @@ Publicado em 13/12/2026 · Revisado em 13/12/2026
 Este artigo é informativo e não substitui a consulta médica.
 
 **Fontes:** Gaudino M, Sandner S, Coronary-artery bypass grafting, N Engl J Med 2026;395:2344-57 (doi:10.1056/NEJMra2516382). Cesar LAM et al., Diretriz de Síndrome Coronariana Crônica, Arq Bras Cardiol 2025 (doi:10.36660/abc.20250619). As recomendações europeias citadas são as da diretriz da European Association for Cardio-Thoracic Surgery de 2024, reproduzidas na revisão de Gaudino e Sandner. Os autores da revisão são cirurgiões e participaram de vários dos estudos que ela cita.`,
+  },
+  {
+    id: 25,
+    title: "LDL de 100, 130 ou 160 é normal? Como ler o seu exame",
+    slug: "ldl-100-130-160-e-normal",
+    excerpt: "O mesmo LDL pode estar bom para uma pessoa e alto para outra. Veja o que significa cada faixa, de 100 a 190, e como saber qual é o valor certo para você.",
+    categoryId: 5,
+    coverImage: "/ldl-exame-cover.webp",
+    content: `Um LDL de 100 pode ser normal, 130 já é elevado e 160 é alto para qualquer pessoa. O LDL é o colesterol ruim, o que se acumula na parede das artérias. O valor ideal depende do seu risco de infarto e AVC. Para quem tem risco baixo, a meta é ficar abaixo de 115 mg/dL. Para quem já teve um infarto, abaixo de 50. As metas são da [Diretriz Brasileira de Dislipidemias de 2025](https://doi.org/10.36660/abc.20250640), da Sociedade Brasileira de Cardiologia.
+
+## Tabela do LDL: o que significa cada valor?
+
+Encontre o seu número na primeira coluna.
+
+| LDL (mg/dL) | O que significa |
+|---|---|
+| Abaixo de 50 | Dentro da meta para quase todos, até no risco muito alto |
+| 50 a 69 | Dentro da meta até o risco alto |
+| 70 a 99 | Dentro da meta até o risco intermediário |
+| 100 a 114 | Dentro da meta só para quem tem risco baixo |
+| 115 a 159 | Acima da meta de todos os grupos |
+| 160 a 189 | Alto. Já coloca a pessoa no risco intermediário, no mínimo |
+| 190 ou mais | Muito alto. Já coloca a pessoa no risco alto e pode ter causa genética |
+
+Existe ainda um grupo de risco extremo, com meta abaixo de 40. São pessoas que já tiveram mais de um evento grave, como dois infartos, ou um evento somado a outras condições de alto risco.
+
+## Por que o valor de referência do laboratório não basta?
+
+O laudo costuma trazer uma faixa geral, e o LDL ideal muda de pessoa para pessoa. Um LDL de 90 está ótimo para um adulto jovem e saudável. Para quem já teve um infarto, o mesmo 90 está longe da meta.
+
+A própria diretriz brasileira pede que o laboratório informe no laudo a meta de cada categoria de risco. Se o seu exame só mostra um número de referência, falta saber em que categoria você está.
+
+## Como saber qual é o meu risco?
+
+Em pessoas de 30 a 79 anos sem doença cardiovascular, o médico usa uma calculadora chamada PREVENT. Ela estima a chance de um problema cardiovascular em 10 anos. Menos de 5% é risco baixo, de 5% a 20% é intermediário, e 20% ou mais é alto.
+
+Algumas situações já aumentam o risco sem depender da conta:
+
+- Infarto, AVC ou obstrução importante em alguma artéria
+- Diabetes, na maioria dos casos
+- [Escore de cálcio](/blog/escore-de-calcio-o-que-e-valores-e-o-que-fazer-com-o-resultado) acima de 100
+- [Lp(a)](/blog/lpa-lipoproteina-a-o-que-e-valor-normal-e-risco-cardiovascular) muito elevada, um tipo de colesterol herdado da família
+
+## LDL de 130 é alto? Precisa de remédio?
+
+No consultório, quando alguém chega com um LDL de 130, eu digo que já é um valor elevado, qualquer que seja o risco. É hora de procurar o que dá para melhorar. Em alguns casos, já vale discutir remédio.
+
+Com risco baixo, o primeiro passo é intensificar os hábitos: [alimentação](/blog/alimentacao-saudavel-para-o-coracao-o-que-a-ciencia-recomenda), exercício, peso e o fim do cigarro. Em geral, espero seis meses para reavaliar.
+
+Se o LDL continuar alto apesar disso, a diretriz brasileira orienta considerar o remédio nestes casos:
+
+- **Risco baixo:** LDL que se mantém em 145 ou mais
+- **Risco intermediário:** LDL que se mantém em 130 ou mais
+- **Risco alto ou acima:** o remédio entra junto com os hábitos, sem essa espera
+
+O tratamento mais usado é a estatina, sozinha ou [junto com a ezetimiba](/blog/estatina-e-ezetimiba-juntas-quando-comecar).
+
+## LDL de 190 ou mais: o que pode ser?
+
+Um LDL nesse nível pode ser hipercolesterolemia familiar, uma condição genética em que o fígado retira pouco LDL do sangue desde o nascimento. A diretriz brasileira estima que ela afete 1 em cada 250 a 300 pessoas.
+
+Quem tem LDL de 190 ou mais precisa de avaliação médica mesmo sem sentir nada e com hábitos bons. A diretriz recomenda começar o tratamento com estatina e ezetimiba. Pais, irmãos e filhos também devem medir o colesterol.
+
+## Colesterol total de 200, 220 ou 240 é alto?
+
+O valor de referência do colesterol total é menos de 190 mg/dL. Esse número soma o LDL, o HDL e outras partículas, e por isso decide pouco quando está sozinho. Duas pessoas com colesterol total de 220 podem ter LDL bem diferentes.
+
+Olhe primeiro o LDL. Depois, o colesterol não-HDL, que é o total menos o HDL e aparece na maioria dos laudos. A meta do não-HDL fica 30 pontos acima da meta do LDL.
+
+## Por que vale a pena baixar o LDL?
+
+Porque o risco cai junto. Uma análise de 26 estudos, com cerca de 170 mil pessoas, mostrou que cada redução de 39 mg/dL no LDL diminui em 22% os infartos, os AVCs e as cirurgias ou stents ([Cholesterol Treatment Trialists, Lancet, 2010](https://doi.org/10.1016/S0140-6736%2810%2961350-5)).
+
+O tempo também conta. O dano nas artérias se acumula ao longo da vida, e por isso não vale esperar anos com o LDL acima da meta.
+
+## Quando procurar o médico?
+
+Marque uma consulta nestes casos:
+
+- LDL de 130 ou mais
+- LDL de 100 ou mais, se você tem diabetes, pressão alta, fuma ou tem infarto precoce na família
+- LDL de 50 ou mais, se você já teve infarto ou AVC ou já colocou stent
+- LDL de 190 ou mais em você ou em um parente próximo
+
+O colesterol alto não dá sintomas. Dor ou aperto no peito e falta de ar precisam de avaliação com qualquer valor de LDL.
+
+## Perguntas frequentes
+
+**Preciso de jejum para medir o LDL?**
+Na maioria das vezes, não. A alimentação altera os triglicerídeos. Se eles vierem acima de 440 mg/dL sem jejum, a diretriz orienta repetir o exame com 12 horas de jejum.
+
+**LDL muito baixo faz mal?**
+Até agora, não há evidência consistente de que faça, segundo a diretriz brasileira. Na análise dos 26 estudos, o tratamento não aumentou os casos de câncer nem as mortes por outras causas.
+
+**Qual é o LDL ideal?**
+Para quem tem risco baixo, abaixo de 115 mg/dL. O valor desce conforme o risco sobe: 100, 70, 50 e 40.
+
+**Quem é magro pode ter LDL alto?**
+Pode. O LDL depende muito da genética e do fígado, e não só do peso e da alimentação.
+
+## Conversa no consultório
+
+Se você está com o exame na mão e não sabe qual é a sua meta, vale conversar. Atendo no consultório em Pinheiros, em São Paulo, e a meta é definida com você, pela sua história, pelos seus exames e pelo seu risco. Para entender a diferença entre LDL, HDL e triglicerídeos, leia o artigo sobre [colesterol alto](/blog/colesterol-alto-entenda-os-numeros-e-as-metas-que-realmente-importam).
+
+**Dr. Bruno Mioto**, médico cardiologista · CRM 112.007-SP · RQE 89316 (Cardiologia) · RQE 89317 (Clínica Médica)
+Publicado em 31/12/2026 · Revisado em 31/12/2026
+
+Este artigo é informativo e não substitui a consulta médica.
+
+**Fontes:** Rached FH et al., Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose 2025, Arq Bras Cardiol 2025 (doi:10.36660/abc.20250640). Cholesterol Treatment Trialists' Collaboration, Lancet 2010;376:1670-81 (doi:10.1016/S0140-6736(10)61350-5).`,
   },
 ];
 
