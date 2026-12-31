@@ -975,7 +975,7 @@ Existem diferentes formas de detectar [aterosclerose subclínica](/blog/ateroscl
 
 **Escore de cálcio coronário (CAC):** é um exame de tomografia sem contraste que quantifica o cálcio depositado nas artérias coronárias. Um escore elevado indica presença de placa aterosclerótica calcificada e prediz risco cardiovascular independentemente dos fatores de risco tradicionais. O CAC é recomendado pelas diretrizes da ACC/AHA (2019) para refinar a decisão de iniciar tratamento com estatina em pacientes de risco intermediário.
 
-**Angiotomografia coronária (ACTC):** visualiza as artérias coronárias com contraste e permite identificar tanto placas calcificadas quanto placas não calcificadas, que não aparecem no escore de cálcio. Fornece informação anatômica mais detalhada.
+**[Angiotomografia coronária](/blog/angiotomografia-de-coronarias-quando-fazer) (ACTC):** visualiza as artérias coronárias com contraste e permite identificar tanto placas calcificadas quanto placas não calcificadas, que não aparecem no escore de cálcio. Fornece informação anatômica mais detalhada.
 
 **Ultrassonografia de carótidas:** avalia a espessura da camada íntima-média das carótidas e pode identificar placas carotídeas. Técnica acessível, sem radiação.
 
@@ -1115,7 +1115,7 @@ Não. O risco é baixo por alguns anos, mas a placa ainda sem cálcio não apare
 Não. O exame mede a quantidade de cálcio, e uma pessoa pode ter escore alto sem nenhum estreitamento importante.
 
 **Qual a diferença entre escore de cálcio e angiotomografia de coronárias?**
-O escore não usa contraste e serve para estimar o risco de quem não tem sintomas. A angiotomografia usa contraste, mostra o interior das artérias e também enxerga a placa sem cálcio.
+O escore não usa contraste e serve para estimar o risco de quem não tem sintomas. A [angiotomografia de coronárias](/blog/angiotomografia-de-coronarias-quando-fazer) usa contraste, mostra o interior das artérias e também enxerga a placa sem cálcio.
 
 **Com que idade devo fazer o escore de cálcio?**
 Em geral depois dos 40 anos, e quando o resultado puder mudar o tratamento.
@@ -1167,7 +1167,7 @@ Não existe exame de sangue que diagnostique a doença instalada. O diagnóstico
 
 **Índice tornozelo-braquial.** Compara a pressão do tornozelo com a do braço. Valor abaixo de 0,9 indica obstrução nas artérias das pernas e, por extensão, doença aterosclerótica em outros territórios. É um exame simples e subutilizado.
 
-**Angiotomografia de coronárias.** Enxerga a placa em si, inclusive a que ainda não calcificou. Não é exame de rastreamento de rotina, e entra em situações selecionadas, quando há dúvida que os outros métodos não resolvem.
+**[Angiotomografia de coronárias](/blog/angiotomografia-de-coronarias-quando-fazer).** Enxerga a placa em si, inclusive a que ainda não calcificou. Não é exame de rastreamento de rotina, e entra em situações selecionadas, quando há dúvida que os outros métodos não resolvem.
 
 ## O que muda quando o exame encontra a doença
 
@@ -1293,7 +1293,7 @@ Quando dois caminhos são bons, digo qual recomendo e por quê, e a escolha é d
 
 **Tratamento clínico é não fazer nada?** Não. É tratar a doença com remédios que reduzem o risco de infarto, controlar os fatores de risco e acompanhar de perto. Foi esse tratamento que teve resultado igual ao do stent nos estudos.
 
-**Todo mundo com angina precisa de cateterismo?** Não. Muitos pacientes ficam bem controlados com remédios. O cateterismo entra quando a angina persiste apesar do tratamento ou quando os exames sugerem alto risco.
+**Todo mundo com angina precisa de cateterismo?** Não. Muitos pacientes ficam bem controlados com remédios. O cateterismo entra quando a angina persiste apesar do tratamento ou quando os exames sugerem alto risco. Em quem tem sintomas e chance baixa ou intermediária de obstrução, a [angiotomografia de coronárias](/blog/angiotomografia-de-coronarias-quando-fazer) pode ser o primeiro exame.
 
 **Vale pedir uma segunda opinião?** Sim. Antes de um procedimento programado existe tempo para isso.
 
@@ -1919,6 +1919,128 @@ Publicado em 31/12/2026 · Revisado em 31/12/2026
 Este artigo é informativo e não substitui a consulta médica.
 
 **Fontes:** Rached FH et al., Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose 2025, Arq Bras Cardiol 2025 (doi:10.36660/abc.20250640). Cholesterol Treatment Trialists' Collaboration, Lancet 2010;376:1670-81 (doi:10.1016/S0140-6736(10)61350-5).`,
+  },
+  {
+    id: 26,
+    title: "Angiotomografia de coronárias: quando fazer o exame",
+    slug: "angiotomografia-de-coronarias-quando-fazer",
+    excerpt: "A angiotomografia de coronárias mostra placas e estreitamentos nas artérias do coração. Veja quando ela é indicada, quando não ajuda e como é o preparo.",
+    categoryId: 1,
+    coverImage: "/angiotomografia-coronarias-cover.webp",
+    content: `A angiotomografia de coronárias é indicada principalmente para quem tem dor no peito ou outro sintoma suspeito e chance baixa ou intermediária de ter uma artéria do coração obstruída. Para quem não sente nada e tem risco baixo ou intermediário, ela não é recomendada como exame de rotina. É o que diz a [diretriz brasileira de tomografia cardiovascular de 2024](https://doi.org/10.36660/abc.20240608), da Sociedade Brasileira de Cardiologia e do Colégio Brasileiro de Radiologia.
+
+## O que a angiotomografia de coronárias mostra?
+
+É uma tomografia do coração feita com contraste na veia. Ela mostra o interior e a parede das coronárias, as artérias que levam sangue ao músculo do coração. Com isso, encontra estreitamentos e placas de gordura, inclusive as que ainda não têm cálcio.
+
+O exame é muito bom para afastar uma obstrução. Segundo a diretriz, ele encontra cerca de 95 em cada 100 pessoas que têm uma artéria obstruída. Para confirmar, é menos preciso: em cerca de 20 de cada 100 pessoas sem obstrução, a imagem sugere um problema que não existe.
+
+## Quando fazer a angiotomografia?
+
+No consultório, na maioria das vezes eu peço esse exame para pacientes com sintomas e chance baixa ou intermediária de obstrução. O médico estima essa chance pelo tipo de sintoma, pela idade e pelo sexo.
+
+| Situação | O que diz a diretriz brasileira |
+|---|---|
+| Sintoma suspeito, com chance baixa ou intermediária de obstrução | Recomendada, inclusive como primeiro exame |
+| Teste de esforço ou cintilografia com resultado duvidoso, ou que não combina com os sintomas | Recomendada |
+| Cateterismo indicado, com chance intermediária de obstrução | Alternativa ao cateterismo |
+| Ponte de safena e sintomas novos | Recomendada para avaliar as pontes |
+| Stent e sintomas novos | Pode ser feita, sobretudo em stent de 3 mm ou mais |
+| Sem sintomas, com risco alto | Só em casos selecionados |
+| Sem sintomas, com risco baixo ou intermediário | Não recomendada como rotina |
+| Sintomas e chance alta de obstrução | Não recomendada. A investigação segue por outro caminho |
+
+## Não sinto nada. Vale a pena fazer?
+
+Na maioria das vezes, não. Quando alguém sem sintomas chega ao consultório pedindo a angiotomografia, eu explico para que ela serve e mostro que há outras formas de avaliar o risco.
+
+Uma delas é o [escore de cálcio](/blog/escore-de-calcio-o-que-e-valores-e-o-que-fazer-com-o-resultado), uma tomografia mais simples, sem contraste. Ele ajuda quando a avaliação clínica deixa dúvida sobre o risco e sobre o tratamento.
+
+## Escore de cálcio, angiotomografia ou cateterismo?
+
+São exames diferentes, para perguntas diferentes.
+
+| Exame | Para que serve | Como é feito |
+|---|---|---|
+| Escore de cálcio | Estimar o risco de quem não tem sintomas | Tomografia sem contraste |
+| Angiotomografia | Procurar placa e obstrução em quem tem sintomas | Tomografia com contraste na veia |
+| Cateterismo | Ver a obstrução em detalhe e, se for o caso, tratar com stent | Cateter por uma artéria do punho ou da virilha |
+
+## Angiotomografia ou teste ergométrico?
+
+Os dois caminhos são válidos. O estudo PROMISE comparou a angiotomografia com testes como o ergométrico e a cintilografia em 10.003 pessoas com sintomas. Depois de cerca de dois anos, a taxa de morte, infarto e outras complicações foi parecida: 3,3% e 3,0% ([Douglas e colaboradores, New England Journal of Medicine, 2015](https://doi.org/10.1056/NEJMoa1415516)).
+
+A angiotomografia mostra a artéria. O teste ergométrico mostra como o coração responde ao esforço. A escolha depende dos sintomas, da idade, de outras doenças e da estrutura disponível.
+
+## A angiotomografia pode evitar um cateterismo?
+
+Pode, em parte dos casos. O estudo DISCHARGE acompanhou 3.561 pessoas com dor no peito estável e cateterismo já indicado. Metade começou pela tomografia, e só 22% desse grupo precisaram do cateterismo depois, segundo a diretriz brasileira.
+
+Os eventos cardiovasculares foram semelhantes nos dois grupos. As complicações graves do procedimento foram menos frequentes em quem começou pela tomografia: 0,5% contra 1,9% ([DISCHARGE, New England Journal of Medicine, 2022](https://doi.org/10.1056/NEJMoa2200963)).
+
+## O exame deu placa. Preciso de stent?
+
+Ter placa não é o mesmo que precisar de stent. A diretriz diz que um estreitamento visto só na tomografia não basta para indicar stent ou cirurgia. A decisão depende também dos sintomas, da falta de sangue no músculo e da resposta aos remédios. Expliquei essa escolha no artigo sobre [stent ou tratamento com remédios](/blog/stent-ou-tratamento-clinico-doenca-coronaria-cronica).
+
+A placa que não obstrui também precisa de cuidado. O estudo SCOT-HEART acompanhou por 10 anos 4.146 pessoas com dor no peito estável. Infarto ou morte por doença coronária ocorreu em 6,6% do grupo que fez a angiotomografia e em 8,2% do outro grupo. A mortalidade geral foi parecida, e o grupo do exame recebeu mais tratamento preventivo ([Williams e colaboradores, The Lancet, 2025](https://doi.org/10.1016/S0140-6736%2824%2902679-5)).
+
+Quando aparece uma placa, é hora de rever a pressão, o cigarro, o açúcar no sangue e a [meta de LDL](/blog/ldl-100-130-160-e-normal).
+
+## Como é o preparo e quais são os riscos?
+
+A clínica que faz o exame passa as orientações, inclusive sobre jejum. O que costuma acontecer:
+
+- **Remédio para o coração bater mais devagar.** A imagem fica melhor abaixo de 60 batimentos por minuto
+- **Nitrato embaixo da língua.** Ele dilata as artérias durante o exame
+- **Prender a respiração** por menos de 15 segundos
+
+A [sociedade internacional de tomografia cardiovascular](https://doi.org/10.1016/j.jcct.2016.10.002) orienta a equipe a perguntar sobre alergias, doenças e remédios. Avise antes do dia marcado se você:
+
+- Já teve reação a contraste
+- Tem doença nos rins ou usa metformina
+- Está grávida ou pode estar
+- Usou sildenafila, tadalafila ou remédio parecido, que não pode ser combinado com o nitrato
+- Tem asma ou arritmia
+
+Não suspenda a metformina por conta própria. A orientação depende da função dos rins, segundo o [consenso americano de radiologia e nefrologia](https://doi.org/10.1016/j.xkme.2020.01.001).
+
+O exame usa radiação. A dose média vai de menos de 3 a cerca de 9 milisieverts, conforme o aparelho e a técnica. Coração acelerado, arritmia e muito cálcio nas artérias podem atrapalhar a imagem.
+
+## Quando procurar o médico?
+
+Marque uma consulta se você tem:
+
+- Dor, aperto ou queimação no peito ao fazer esforço, que passa com o repouso
+- Falta de ar ou cansaço novo em atividades que antes eram fáceis
+- Um exame do coração com resultado duvidoso
+- Stent ou ponte de safena e voltou a ter sintomas
+
+Dor no peito forte, em repouso ou com suor frio e falta de ar é emergência. Ligue para o SAMU, no 192. Veja [como reconhecer um infarto](/blog/infarto-do-miocardio-sintomas-prevencao-e-o-que-fazer-em-emergencia).
+
+## Perguntas frequentes
+
+**Angiotomografia de coronárias é o mesmo que cateterismo?**
+Não. A angiotomografia usa contraste na veia e só faz imagens. No cateterismo, um cateter chega até as artérias do coração e permite colocar um stent.
+
+**Quem tem stent pode fazer angiotomografia?**
+Pode. O metal atrapalha a imagem, principalmente em stent pequeno. Por isso, muitas vezes o primeiro exame é outro, como a cintilografia.
+
+**Quem tem alergia a contraste pode fazer?**
+Depende da reação. Quem já teve uma reação grave em geral não deve fazer. Nos outros casos, a equipe avalia o risco e o preparo.
+
+**Se o exame vier normal, posso ficar tranquilo?**
+É um bom sinal. Quem não tem placa nas coronárias tem menos infartos nos anos seguintes. Pressão, colesterol, peso e cigarro continuam pedindo cuidado.
+
+## Conversa no consultório
+
+Se você tem um pedido de angiotomografia na mão, ou um resultado que não entendeu, vale conversar. Atendo no consultório em Pinheiros, em São Paulo, e a escolha do exame parte dos seus sintomas, da sua história e do seu risco.
+
+**Dr. Bruno Mioto**, médico cardiologista · CRM 112.007-SP · RQE 89316 (Cardiologia) · RQE 89317 (Clínica Médica)
+Publicado em 31/12/2026 · Revisado em 31/12/2026
+
+Este artigo é informativo e não substitui a consulta médica.
+
+**Fontes:** Magalhães TA et al., Diretriz de Tomografia Computadorizada e Ressonância Magnética Cardiovascular da SBC e do CBR, Arq Bras Cardiol 2024 (doi:10.36660/abc.20240608). Douglas PS et al., N Engl J Med 2015 (doi:10.1056/NEJMoa1415516). DISCHARGE Trial Group, N Engl J Med 2022 (doi:10.1056/NEJMoa2200963). Williams MC et al., Lancet 2025;405:329-37 (doi:10.1016/S0140-6736(24)02679-5). Abbara S et al., diretriz da SCCT para a realização da angiotomografia, J Cardiovasc Comput Tomogr 2016;10:435-49 (doi:10.1016/j.jcct.2016.10.002). Davenport MS et al., contraste e função dos rins, Kidney Med 2020 (doi:10.1016/j.xkme.2020.01.001).`,
   },
 ];
 
