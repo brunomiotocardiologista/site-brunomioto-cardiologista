@@ -1019,99 +1019,118 @@ Se você tem diagnóstico de aterosclerose, histórico familiar de infarto preco
   },
   {
     id: 17,
-    title: "Escore de cálcio: o que é, valores e o que fazer com o resultado",
+    title: "Escore de cálcio: valor normal e tabela de resultados",
     slug: "escore-de-calcio-o-que-e-valores-e-o-que-fazer-com-o-resultado",
-    excerpt: "O escore de cálcio mostra aterosclerose anos antes do primeiro sintoma. Entenda a tabela de valores, o que significa escore zero e o que muda no tratamento quando o resultado vem alto.",
+    excerpt: "O valor normal do escore de cálcio é zero. Veja a tabela de resultados, o que muda acima de 100 e de 300 e o que fazer quando o exame vem alto.",
     categoryId: 2,
     coverImage: "/escore-calcio-cover.webp",
-    content: `## O que é o escore de cálcio coronário?
+    content: `O valor normal do escore de cálcio é zero. Zero quer dizer que a tomografia não achou cálcio nas artérias do coração, e o risco de infarto nos anos seguintes é baixo. De 1 a 100 já existe aterosclerose, em pequena quantidade. Acima de 100 o risco é alto, e acima de 300 é muito alto, segundo a [Diretriz Brasileira de Dislipidemias de 2025](https://doi.org/10.36660/abc.20250640), da Sociedade Brasileira de Cardiologia.
 
-O **escore de cálcio coronário**, também chamado de **escore de Agatston** ou CAC (sigla em inglês para cálcio da artéria coronária), é um exame de tomografia computadorizada que mede a quantidade de cálcio depositada nas paredes das artérias do coração.
+## Tabela do escore de cálcio: o que significa cada valor?
 
-A lógica por trás dele é direta: cálcio nas coronárias só aparece onde existe [placa de aterosclerose](/blog/placa-de-aterosclerose-o-que-e-como-se-forma-e-se-pode-regredir). Artéria saudável não calcifica. Por isso o exame não estima um risco teórico, ele mostra doença que já começou, muitos anos antes de qualquer sintoma.
+O resultado é um número único, em unidades Agatston, que soma o cálcio de todas as coronárias.
 
-É um dos poucos exames capazes de transformar estatística em informação sobre o seu corpo. Duas pessoas com a mesma idade, o mesmo colesterol e a mesma pressão podem ter escores completamente diferentes, e é isso que muda a conduta.
+| Escore de cálcio | O que significa | Risco cardiovascular |
+|---|---|---|
+| 0 | Nenhum cálcio detectado | Baixo na maioria das pessoas |
+| 1 a 100 | Aterosclerose em pequena quantidade | Depende da idade, do percentil e dos outros fatores |
+| 101 a 300 | Aterosclerose em quantidade moderada | Alto |
+| Acima de 300 | Aterosclerose extensa | Muito alto, parecido com o de quem já teve infarto ou AVC |
+| 1.000 ou mais | Aterosclerose muito extensa | O mais alto da tabela |
 
-## Tabela de valores: como interpretar o resultado
+Os cortes de 100 e de 300 são os da diretriz de 2025. Alguns laudos usam 400 como limite do risco muito alto, que era o corte da [diretriz brasileira de tomografia de 2024](https://doi.org/10.36660/abc.20240608). A última linha vem do estudo MESA, que acompanhou 6.814 pessoas sem doença cardíaca conhecida. Com escore de 1.000 ou mais, o risco cardiovascular foi 65% maior do que com escore entre 400 e 999 ([Peng e colaboradores, Circulation, 2021](https://doi.org/10.1161/CIRCULATIONAHA.120.050545)).
 
-O resultado sai como um número único, somando o cálcio das três artérias principais.
+Os cortes mudam em dois grupos. Para quem tem diabetes, um escore entre 10 e 300 já indica risco alto. Na hipercolesterolemia familiar, o colesterol alto de origem genética, basta passar de 100 para o risco ser muito alto.
 
-| Escore | O que significa |
-|---|---|
-| 0 | Nenhum cálcio detectável. Risco muito baixo nos próximos anos |
-| 1 a 99 | Aterosclerose leve. Decisão individualizada, com peso maior acima dos 55 anos |
-| 100 a 399 | Aterosclerose moderada. Indicação de tratamento e controle intensivo dos fatores de risco |
-| 400 a 999 | Doença extensa. Alto risco de eventos |
-| 1.000 ou mais | Risco muito alto, com taxas de eventos comparáveis às de quem já infartou |
+## Por que o valor depende da idade?
 
-**Preste atenção no limite de 300.** A Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose 2025, da Sociedade Brasileira de Cardiologia, classifica escore acima de 300 como **risco muito alto**, a mesma categoria de quem já teve um evento, com meta de LDL abaixo de 50 mg/dL. Em quem tem diabetes o limite é bem menor: escore entre 10 e 300 já classifica como alto risco.
+O cálcio aumenta com o passar dos anos, e os homens têm mais do que as mulheres. Por isso vale olhar também o **percentil**, que compara o seu número com o de pessoas da mesma idade e do mesmo sexo.
 
-**O percentil importa tanto quanto o número.** Um escore de 80 aos 70 anos é comum. O mesmo 80 aos 45 anos coloca a pessoa entre as piores da faixa etária e muda completamente a decisão. Peça sempre o percentil para idade e sexo junto do valor absoluto.
+Um percentil acima de 75 significa mais cálcio do que 75 em cada 100 pessoas parecidas com você. Para a diretriz brasileira, isso já coloca a pessoa em risco alto, mesmo com escore abaixo de 100. Um escore de 80 preocupa muito mais aos 45 anos do que aos 70.
 
-## Escore zero: o que ele garante, e por quanto tempo
+Se o percentil não estiver no laudo, o seu médico consegue calcular. A referência mais usada é a do [estudo MESA](https://doi.org/10.1161/CIRCULATIONAHA.105.580696).
 
-Escore zero é o melhor resultado possível e o mais mal interpretado.
+## O que é o escore de cálcio?
 
-Ele significa risco muito baixo de infarto no curto e médio prazo, e é a principal situação em que se pode adiar com segurança o início de uma estatina em alguém que estava na dúvida. Mas zero não é um passaporte vitalício.
+O escore de cálcio coronário, que muita gente chama de score de cálcio, é uma tomografia que mede o cálcio nas paredes das artérias do coração. No laudo ele também aparece como escore de Agatston ou CAC, a sigla em inglês para cálcio da artéria coronária.
 
-O estudo MESA, que acompanhou milhares de pessoas com escore zero, mostrou que a validade prática desse resultado fica entre **3 e 7 anos**, dependendo da idade e dos fatores de risco de cada um. Cerca de 25% das pessoas já tinham cálcio detectável em seis anos, e metade em dez anos. Em quem tem diabetes, esse prazo encurta bastante.
+O cálcio nas coronárias faz parte da [placa de aterosclerose](/blog/placa-de-aterosclerose-o-que-e-como-se-forma-e-se-pode-regredir), a placa de gordura na parede da artéria. O exame mostra uma doença que já começou, muitas vezes anos antes do primeiro sintoma. Duas pessoas com a mesma idade e o mesmo colesterol podem ter escores bem diferentes, e isso muda o tratamento.
 
-Há uma segunda limitação, mais importante: o exame enxerga cálcio, não placa. **Placa jovem, mole e não calcificada não aparece.** É por isso que um escore zero é muito menos tranquilizador em uma pessoa de 40 anos, fumante, ou com [Lp(a) elevada](/blog/lpa-lipoproteina-a-o-que-e-valor-normal-e-risco-cardiovascular) e história familiar de infarto precoce. Nesses casos o zero não encerra a conversa.
+## Escore de cálcio zero: o que significa e por quanto tempo vale?
 
-## Meu escore deu alto. E agora?
+O zero é o melhor resultado. Quem estava na dúvida sobre começar uma estatina, em geral, pode esperar.
 
-Primeiro, a parte que ninguém diz em voz alta: escore alto não é sentença de infarto e não significa que você [precisa de cateterismo](/blog/stent-ou-tratamento-clinico-doenca-coronaria-cronica). Ele não mede entupimento, mede quantidade de doença.
+Esse resultado tem prazo. No estudo MESA, 53% das pessoas que começaram com zero já tinham algum cálcio dez anos depois. Os autores sugerem repetir o exame entre **3 e 7 anos**, conforme o perfil de cada um, e antes disso em quem tem diabetes ([Dzaye e colaboradores, JACC Cardiovascular Imaging, 2021](https://doi.org/10.1016/j.jcmg.2020.06.048)). A diretriz brasileira de tomografia fala em 3 a 5 anos.
 
-O que muda, na prática:
+O exame também tem um limite: a placa jovem, ainda sem cálcio, não aparece. O zero tranquiliza menos quem fuma, tem diabetes ou tem história de infarto precoce na família. A [Lp(a) elevada](/blog/lpa-lipoproteina-a-o-que-e-valor-normal-e-risco-cardiovascular) também entra nessa conta.
 
-- **A meta de colesterol fica mais rigorosa.** Sair de um LDL abaixo de 100 para abaixo de 70 ou de 50 costuma significar começar ou intensificar a estatina
-- **Pressão, glicemia e tabagismo passam a ser tratados com outro nível de exigência**
-- **A adesão melhora.** Ver o próprio cálcio é, na prática clínica, um dos argumentos mais convincentes que existem para alguém levar a prevenção a sério
-- **Não se repete o exame para acompanhar tratamento.** O cálcio pode até aumentar com estatina, porque a placa se estabiliza calcificando. Repetir o escore para ver "se melhorou" gera confusão sem informação útil
+## Escore de cálcio alto: o que fazer?
 
-Se houver sintomas, como dor no peito ou falta de ar aos esforços, o caminho é outro: o escore de cálcio não é o exame indicado para investigar sintoma.
+Um escore alto pede consulta, mas não quer dizer que você vai ter um infarto nem que [precisa de cateterismo](/blog/stent-ou-tratamento-clinico-doenca-coronaria-cronica). O exame mede a quantidade de doença. Ele não mostra se a artéria está entupida.
 
-## Quem deve fazer o exame
+Na prática, quatro coisas mudam:
 
-A diretriz brasileira de 2025 recomenda primeiro calcular o risco pela calculadora **PREVENT**, para pessoas de 30 a 79 anos sem doença cardiovascular conhecida. O escore de cálcio entra depois, como desempate:
+- **A meta do LDL, o colesterol ruim, fica mais baixa.** Pela diretriz brasileira, o alvo é menos de 70 mg/dL no risco alto e menos de 50 mg/dL no risco muito alto. Isso costuma exigir estatina, muitas vezes [junto com a ezetimiba](/blog/estatina-e-ezetimiba-juntas-quando-comecar)
+- **A pressão e o açúcar no sangue** passam a ser controlados mais de perto
+- **Quem fuma precisa parar**
+- **A aspirina entra em discussão** em alguns casos, pesando o risco de sangramento. O artigo sobre [quem deve tomar aspirina todo dia](/blog/aspirina-todo-dia-quem-deve-tomar) explica quando
 
-- **Recomendação forte** para quem ficou em **risco intermediário**, tem mais de 40 anos e LDL entre 70 e 159 mg/dL. É aqui que o exame rende mais, porque é exatamente a faixa em que médico e paciente ficam na dúvida sobre começar ou não o remédio
-- **Recomendação condicional** para quem ficou em **risco baixo**, tem mais de 40 anos e história familiar de doença cardiovascular precoce
+## Como diminuir o escore de cálcio?
 
-Ou seja, o exame serve para decidir, não para rastrear todo mundo.
+Não existe remédio que faça o escore baixar, e o tratamento não busca isso. A estatina muitas vezes aumenta o número, porque a placa mole fica mais dura e estável, e placa estável rompe menos.
 
-## Quem não precisa fazer
+Por isso a [diretriz americana de 2026](https://doi.org/10.1161/CIR.0000000000001423) não indica repetir o exame em quem já começou o tratamento. O acompanhamento é feito pelo colesterol, pela pressão e pelos outros fatores de risco.
 
-- Quem **já teve infarto, AVC ou colocou stent**. O risco já está definido e o tratamento é máximo de qualquer forma
-- Quem **já é de risco muito alto** por outros critérios, porque o resultado não mudaria a conduta
-- Quem **tem sintomas cardíacos**, que exige teste funcional ou angiotomografia
-- Quem tem **menos de 40 anos** e nenhum fator de risco relevante
+## Quem deve fazer o exame?
 
-## Como é feito o exame
+O escore de cálcio ajuda quando ainda há dúvida sobre começar ou não o tratamento. A diretriz brasileira recomenda calcular antes o risco em 10 anos, com a calculadora PREVENT, em pessoas de 30 a 79 anos sem doença cardiovascular. Depois disso, o exame pode ajudar dois grupos:
 
-É uma tomografia rápida e simples. **Não usa contraste** e **não exige jejum**. A pessoa deita, são colocados eletrodos no tórax para sincronizar as imagens com o batimento, e pede-se que prenda a respiração por alguns segundos. A aquisição leva poucos minutos e a visita inteira costuma ficar em 15 a 20 minutos.
+- Quem ficou em **risco intermediário**, tem mais de 40 anos e LDL entre 70 e 159 mg/dL
+- Quem ficou em **risco baixo**, na mesma faixa de idade e de LDL, e tem história de doença cardiovascular precoce na família
 
-A dose de radiação é baixa, em torno de 1 mSv na maioria dos protocolos modernos, menos do que a radiação natural que qualquer pessoa recebe ao longo de um ano. É necessário pedido médico.
+O exame não costuma ajudar quem já teve infarto ou AVC ou já colocou stent, porque o risco desses pacientes já é conhecido. Também não serve para investigar dor no peito.
 
-## FAQ: perguntas frequentes sobre o escore de cálcio
+## Como é feito o exame?
 
-**Escore de cálcio zero significa que estou livre de infarto?** Não. Significa risco muito baixo por um período que costuma ser de 3 a 7 anos. Placa não calcificada não aparece no exame, então o zero é menos tranquilizador em jovens, fumantes e diabéticos.
+É uma tomografia sem contraste, que dura cerca de 10 minutos. Você deita, recebe eletrodos no peito e prende a respiração por alguns segundos. A dose de radiação é baixa, em torno de 1 mSv, parecida com a de uma mamografia. O exame precisa de pedido médico.
 
-**Escore de cálcio alto significa artéria entupida?** Não. O exame mede quantidade de doença, não grau de obstrução. É possível ter escore alto com artérias sem estreitamento importante.
+## Quando procurar o médico?
 
-**Dá para baixar o escore de cálcio?** Não, e não é esse o objetivo. O cálcio tende a aumentar mesmo com tratamento correto, porque estabilizar a placa envolve calcificá-la. O que se trata é o risco, não o número.
+Marque uma consulta nestes casos:
 
-**Preciso repetir o exame?** Para acompanhar tratamento, não. Para reavaliar quem deu zero e segue sem tratamento, costuma fazer sentido depois de alguns anos, conforme o perfil de risco.
+- O escore veio acima de zero
+- O percentil passou de 75
+- O escore veio zero, mas você fuma, tem diabetes ou tem história de infarto precoce na família
 
-**O plano de saúde cobre?** A cobertura varia conforme a indicação e o plano. Vale confirmar com a operadora antes, com o pedido médico em mãos.
+Dor ou aperto no peito, falta de ar aos esforços ou desmaio precisam de avaliação mesmo com escore zero. Se a dor no peito for forte, durar mais de alguns minutos ou vier com suor frio e falta de ar, ligue para o SAMU (192).
 
-**Qual a diferença entre escore de cálcio e angiotomografia de coronárias?** O escore mede cálcio, sem contraste, e serve para estratificar risco em quem não tem sintomas. A angiotomografia usa contraste, mostra o interior das artérias e serve para investigar sintomas ou doença obstrutiva.
+## Perguntas frequentes
 
-**Com que idade devo fazer?** Em geral a partir dos 40 anos, e apenas quando o resultado for mudar a decisão de tratar. Antes disso, só em situações específicas, como história familiar de infarto precoce.
+**Escore de cálcio zero significa que estou livre de infarto?**
+Não. O risco é baixo por alguns anos, mas a placa ainda sem cálcio não aparece no exame.
 
-Como **cardiologista em São Paulo** com foco em prevenção cardiovascular, uso o escore de cálcio principalmente naquele paciente que está no meio do caminho, em que a decisão de iniciar tratamento não é óbvia. Se você fez o exame e ficou com o resultado na mão sem saber o que ele significa, ou quer entender se faz sentido no seu caso, vale marcar uma [avaliação de risco cardiovascular](/blog/check-up-cardiologico-quando-fazer-e-o-que-esperar).
+**Escore de cálcio alto significa artéria entupida?**
+Não. O exame mede a quantidade de cálcio, e uma pessoa pode ter escore alto sem nenhum estreitamento importante.
 
-Este artigo é informativo e não substitui a consulta médica.`,
+**Qual a diferença entre escore de cálcio e angiotomografia de coronárias?**
+O escore não usa contraste e serve para estimar o risco de quem não tem sintomas. A angiotomografia usa contraste, mostra o interior das artérias e também enxerga a placa sem cálcio.
+
+**Com que idade devo fazer o escore de cálcio?**
+Em geral depois dos 40 anos, e quando o resultado puder mudar o tratamento.
+
+**O plano de saúde cobre o escore de cálcio?**
+Depende do plano e da indicação. Confirme com a operadora antes, com o pedido médico em mãos.
+
+## Conversa no consultório
+
+Uso o escore de cálcio principalmente no paciente que está no meio do caminho, quando ainda há dúvida sobre iniciar o tratamento. Se você está com o resultado na mão e quer entender o que ele muda no seu caso, atendo no consultório em Pinheiros, em São Paulo.
+
+**Dr. Bruno Mioto**, médico cardiologista · CRM 112.007-SP · RQE 89316 (Cardiologia) · RQE 89317 (Clínica Médica)
+Revisado em 31/12/2026
+
+Este artigo é informativo e não substitui a consulta médica.
+
+**Fontes:** Rached FH et al., Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose 2025, Arq Bras Cardiol 2025 (doi:10.36660/abc.20250640). Magalhães TA et al., Diretriz de Tomografia Computadorizada e Ressonância Magnética Cardiovascular, Arq Bras Cardiol 2024 (doi:10.36660/abc.20240608). Blumenthal RS et al., 2026 ACC/AHA Guideline on the Management of Dyslipidemia, Circulation 2026 (doi:10.1161/CIR.0000000000001423). Peng AW et al., Circulation 2021 (doi:10.1161/CIRCULATIONAHA.120.050545). Dzaye O et al., JACC Cardiovasc Imaging 2021 (doi:10.1016/j.jcmg.2020.06.048). McClelland RL et al., Circulation 2006 (doi:10.1161/CIRCULATIONAHA.105.580696).`,
   },
   {
     id: 18,
